@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
+import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowLeft, Calendar, Clock, Tag, User, Sparkles, Wrench, Share2 } from 'lucide-react';
-import { BLOG_POSTS, BlogPost } from '@/data/blog';
+import { ArrowLeft, Calendar, Clock, Tag, User, Sparkles, Wrench } from 'lucide-react';
+import { BLOG_POSTS } from '@/data/blog';
 import { SITE_CONFIG } from '@/data/tools';
 
 interface PageProps {
@@ -53,7 +54,26 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-export default async function BlogPostPage({ params }: PageProps) {
+// Shell exported as the page — keeps the static shell instant.
+// The async content (which awaits params) lives inside Suspense.
+export default function BlogPostPage({ params }: PageProps) {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex items-center justify-center">
+          <div className="text-center">
+            <div className="inline-block w-8 h-8 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin mb-3" />
+            <p className="text-sm text-slate-500 dark:text-slate-400">Loading article...</p>
+          </div>
+        </div>
+      }
+    >
+      <BlogPostContent params={params} />
+    </Suspense>
+  );
+}
+
+async function BlogPostContent({ params }: PageProps) {
   const { slug } = await params;
   const post = BLOG_POSTS.find((p) => p.slug === slug);
 
@@ -207,7 +227,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-semibold mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              100% Free & Browser-Native
+              100% Free &amp; Browser-Native
             </div>
             <h3 className="text-2xl font-bold mb-1">Try Our Online Tools</h3>
             <p className="text-indigo-100 text-sm max-w-md">
