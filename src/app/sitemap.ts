@@ -2,17 +2,6 @@ import { MetadataRoute } from 'next';
 import { TOOLS, SITE_CONFIG } from '@/data/tools';
 import { BLOG_POSTS } from '@/data/blog';
 
-// Tools that are listed in data but don't have a built page yet — exclude from sitemap
-const COMING_SOON_SLUGS = new Set([
-  'compress-pdf',
-  'merge-pdf',
-  'split-pdf',
-  'pdf-to-jpg',
-  'meta-tag-generator',
-  'schema-generator',
-  'whatsapp-link-generator',
-]);
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.url;
 
@@ -53,10 +42,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Tool routes — only include tools that have actual pages built
-  const toolRoutes: MetadataRoute.Sitemap = TOOLS.filter(
-    (tool) => !COMING_SOON_SLUGS.has(tool.slug)
-  ).map((tool) => ({
+  // Tool routes — all tools have dedicated pages
+  const toolRoutes: MetadataRoute.Sitemap = TOOLS.map((tool) => ({
     url: `${baseUrl}${tool.href}`,
     lastModified: launchDate,
     changeFrequency: 'weekly' as const,
