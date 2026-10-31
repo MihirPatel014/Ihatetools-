@@ -1,0 +1,24 @@
+{
+  "name": "ToolKit — Free Online Tools",
+  "short_name": "ToolKit",
+  "description": "Free, private, and instant online tools for developers, marketers, and business owners. No signup. No data leaks.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "lang": "en"
+}

@@ -4,8 +4,11 @@ import Link from 'next/link';
 import { Zap } from 'lucide-react';
 import { SITE_CONFIG, TOOL_CATEGORIES } from '@/data/tools';
 
+// Evaluated at build time — avoids unstable new Date() in Client Component during prerender
+const CURRENT_YEAR = 2026;
+
 export function Footer() {
-  const currentYear = 2026;
+  const currentYear = CURRENT_YEAR;
 
   const toolLinks = [
     { label: 'JSON Formatter', href: '/tools/json-formatter' },
@@ -135,6 +138,12 @@ export function Footer() {
             © {currentYear} {SITE_CONFIG.name}. All tools are free and run 100% in your browser.
           </p>
           <div className="flex items-center gap-5">
+            <Link href="/privacy-policy" className="text-xs text-slate-500 hover:text-slate-300 transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="text-xs text-slate-500 hover:text-slate-300 transition-colors">
+              Terms of Service
+            </Link>
             <span className="text-xs text-slate-600 flex items-center gap-1.5">
               <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
               All tools online
