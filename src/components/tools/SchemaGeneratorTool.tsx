@@ -365,14 +365,14 @@ export function SchemaGeneratorTool() {
                             <Trash2 size={14} />
                           </button>
                         </div>
-                        <input
+                        <input aria-label="SchemaGenerator text"
                           type="text"
                           value={item.question}
                           onChange={(e) => updateFaq(idx, 'question', e.target.value)}
                           placeholder="e.g. Is ihatetools free to use?"
                           className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all font-medium"
                         />
-                        <textarea
+                        <textarea aria-label="SchemaGenerator textarea"
                           rows={2}
                           value={item.answer}
                           onChange={(e) => updateFaq(idx, 'answer', e.target.value)}
@@ -394,7 +394,7 @@ export function SchemaGeneratorTool() {
 
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Headline / Article Title *</label>
-                    <input
+                    <input aria-label="Headline / Article Title"
                       type="text"
                       value={article.headline}
                       onChange={(e) => setArticle({ ...article, headline: e.target.value })}
@@ -404,7 +404,7 @@ export function SchemaGeneratorTool() {
 
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Description / Summary</label>
-                    <textarea
+                    <textarea aria-label="Description / Summary"
                       rows={2}
                       value={article.description}
                       onChange={(e) => setArticle({ ...article, description: e.target.value })}
@@ -415,7 +415,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Author Name</label>
-                      <input
+                      <input aria-label="Author Name"
                         type="text"
                         value={article.author}
                         onChange={(e) => setArticle({ ...article, author: e.target.value })}
@@ -424,7 +424,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Publisher Name</label>
-                      <input
+                      <input aria-label="Publisher Name"
                         type="text"
                         value={article.publisher}
                         onChange={(e) => setArticle({ ...article, publisher: e.target.value })}
@@ -436,7 +436,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Date Published</label>
-                      <input
+                      <input aria-label="Date Published"
                         type="date"
                         value={article.datePublished}
                         onChange={(e) => setArticle({ ...article, datePublished: e.target.value })}
@@ -445,7 +445,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Article URL</label>
-                      <input
+                      <input aria-label="Article URL"
                         type="url"
                         value={article.url}
                         onChange={(e) => setArticle({ ...article, url: e.target.value })}
@@ -456,7 +456,7 @@ export function SchemaGeneratorTool() {
 
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Image / Thumbnail URL</label>
-                    <input
+                    <input aria-label="Image / Thumbnail URL"
                       type="url"
                       value={article.image}
                       onChange={(e) => setArticle({ ...article, image: e.target.value })}
@@ -476,7 +476,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Organization Name *</label>
-                      <input
+                      <input aria-label="Organization Name"
                         type="text"
                         value={org.name}
                         onChange={(e) => setOrg({ ...org, name: e.target.value })}
@@ -485,7 +485,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Official Website URL *</label>
-                      <input
+                      <input aria-label="Official Website URL"
                         type="url"
                         value={org.url}
                         onChange={(e) => setOrg({ ...org, url: e.target.value })}
@@ -497,7 +497,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Logo URL</label>
-                      <input
+                      <input aria-label="Logo URL"
                         type="url"
                         value={org.logo}
                         onChange={(e) => setOrg({ ...org, logo: e.target.value })}
@@ -506,7 +506,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Contact Email</label>
-                      <input
+                      <input aria-label="Contact Email"
                         type="email"
                         value={org.email}
                         onChange={(e) => setOrg({ ...org, email: e.target.value })}
@@ -517,7 +517,7 @@ export function SchemaGeneratorTool() {
 
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Description</label>
-                    <textarea
+                    <textarea aria-label="Description"
                       rows={2}
                       value={org.description}
                       onChange={(e) => setOrg({ ...org, description: e.target.value })}
@@ -527,7 +527,7 @@ export function SchemaGeneratorTool() {
 
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Social Profiles (sameAs - one per line)</label>
-                    <textarea
+                    <textarea aria-label="Social Profiles (sameAs - one per line)"
                       rows={3}
                       value={org.sameAs}
                       onChange={(e) => setOrg({ ...org, sameAs: e.target.value })}
@@ -548,7 +548,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Application Name *</label>
-                      <input
+                      <input aria-label="Application Name"
                         type="text"
                         value={software.name}
                         onChange={(e) => setSoftware({ ...software, name: e.target.value })}
@@ -557,7 +557,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Application Category</label>
-                      <select
+                      <select aria-label="Application Category"
                         value={software.applicationCategory}
                         onChange={(e) => setSoftware({ ...software, applicationCategory: e.target.value })}
                         className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all"
@@ -574,7 +574,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Operating System</label>
-                      <input
+                      <input aria-label="Operating System"
                         type="text"
                         value={software.operatingSystem}
                         onChange={(e) => setSoftware({ ...software, operatingSystem: e.target.value })}
@@ -583,7 +583,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Application URL</label>
-                      <input
+                      <input aria-label="Application URL"
                         type="url"
                         value={software.url}
                         onChange={(e) => setSoftware({ ...software, url: e.target.value })}
@@ -595,7 +595,7 @@ export function SchemaGeneratorTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Price (0 for free)</label>
-                      <input
+                      <input aria-label="Price (0 for free)"
                         type="text"
                         value={software.price}
                         onChange={(e) => setSoftware({ ...software, price: e.target.value })}
@@ -604,7 +604,7 @@ export function SchemaGeneratorTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-slate-700 block mb-1">Currency Code</label>
-                      <input
+                      <input aria-label="Currency Code"
                         type="text"
                         value={software.currency}
                         onChange={(e) => setSoftware({ ...software, currency: e.target.value })}
@@ -615,7 +615,7 @@ export function SchemaGeneratorTool() {
 
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Description</label>
-                    <textarea
+                    <textarea aria-label="Description"
                       rows={2}
                       value={software.description}
                       onChange={(e) => setSoftware({ ...software, description: e.target.value })}
@@ -649,14 +649,14 @@ export function SchemaGeneratorTool() {
                         <span className="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0">
                           {idx + 1}
                         </span>
-                        <input
+                        <input aria-label="SchemaGenerator text"
                           type="text"
                           value={step.name}
                           onChange={(e) => updateBreadcrumb(idx, 'name', e.target.value)}
                           placeholder="Label (e.g. Home)"
                           className="w-1/3 px-3 py-1.5 text-xs rounded-lg border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600"
                         />
-                        <input
+                        <input aria-label="SchemaGenerator url"
                           type="url"
                           value={step.url}
                           onChange={(e) => updateBreadcrumb(idx, 'url', e.target.value)}

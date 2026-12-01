@@ -5,13 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Terms and Conditions Generator | Terms of Service Maker',
   description:
     'Generate free, legally binding terms and conditions, terms of service, and user agreements for websites, mobile apps, and SaaS businesses. Customizable clauses and jurisdiction.',
-  keywords: [
-    'terms and conditions generator',
-    'free terms of service maker',
-    'terms of use generator',
-    'website terms template',
-    'generate terms and conditions online',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/terms-conditions-generator',
   },

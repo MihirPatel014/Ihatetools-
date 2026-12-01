@@ -8,17 +8,6 @@ export const metadata: Metadata = {
   title: 'Free Online JSON Formatter & Validator | Beautify, Minify & Fix JSON',
   description:
     'Best free online JSON Formatter, Validator & Beautifier. Inspect syntax errors, auto-repair trailing commas & single quotes, minify JSON, and explore interactive tree view 100% client-side.',
-  keywords: [
-    'json formatter',
-    'json validator',
-    'json beautifier',
-    'json prettify',
-    'minify json',
-    'fix json errors',
-    'json tree view',
-    'json editor online',
-    'free developer tools',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/json-formatter`,
   },

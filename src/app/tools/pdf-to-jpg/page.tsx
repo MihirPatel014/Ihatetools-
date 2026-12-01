@@ -6,14 +6,6 @@ export const metadata: Metadata = {
   title: 'Free PDF to JPG Converter | PDF to PNG Online | ihatetools',
   description:
     'Convert PDF pages to high-resolution JPG or PNG images online for free. Adjust quality and DPI, works entirely in your browser.',
-  keywords: [
-    'pdf to jpg',
-    'pdf to png',
-    'convert pdf to image',
-    'free pdf to jpg converter',
-    'rasterize pdf online',
-    'pdf image extractor',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/pdf-to-jpg`,
   },

@@ -224,6 +224,7 @@ export function ToolsExplorer() {
             <input
               type="text"
               placeholder="Search tools..."
+              aria-label="Search tools"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-9 pr-8 py-1.5 text-sm bg-transparent border-none focus:outline-none text-gray-900 placeholder:text-gray-400"
@@ -277,6 +278,7 @@ export function ToolsExplorer() {
                 <input
                   type="text"
                   placeholder="Search tools..."
+                  aria-label="Search tools"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full pl-10 pr-8 py-2 text-sm bg-transparent border-none focus:outline-none text-gray-900 placeholder:text-gray-400"

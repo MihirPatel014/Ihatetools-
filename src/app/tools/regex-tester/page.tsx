@@ -5,14 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Online Regex Tester & Debugger | ihatetools',
   description:
     'Test, debug, and validate regular expressions with real-time match highlighting, capturing group extraction, and regex presets. 100% browser-native execution.',
-  keywords: [
-    'regex tester',
-    'regular expression tester',
-    'regex debugger',
-    'test regex online',
-    'regex cheat sheet',
-    'free developer tools',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/regex-tester',
   },

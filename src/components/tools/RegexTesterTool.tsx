@@ -187,7 +187,7 @@ export function RegexTesterTool() {
 
           <div className="relative flex items-center">
             <span className="absolute left-4 text-gray-400 font-mono text-base">/</span>
-            <input
+            <input aria-label="RegexTester text"
               type="text"
               value={pattern}
               onChange={(e) => setPattern(e.target.value)}
@@ -214,7 +214,7 @@ export function RegexTesterTool() {
                 <span className="text-xs font-bold text-gray-700 uppercase tracking-wider">Test Text</span>
                 <span className="text-xs font-semibold text-blue-600">{matches.length} matches found</span>
               </div>
-              <textarea
+              <textarea aria-label="RegexTester textarea"
                 value={testText}
                 onChange={(e) => setTestText(e.target.value)}
                 placeholder="Type or paste sample text to test..."

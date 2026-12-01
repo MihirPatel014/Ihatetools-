@@ -6,14 +6,6 @@ export const metadata: Metadata = {
   title: 'Free PDF Merger | Combine PDF Files Online | ihatetools',
   description:
     'Merge multiple PDF files into one document online for free. Drag, drop, reorder, and combine PDFs instantly in your browser.',
-  keywords: [
-    'merge pdf',
-    'combine pdf files',
-    'join pdfs online',
-    'free pdf merger',
-    'combine pdf without upload',
-    'merge pdf documents free',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/merge-pdf`,
   },

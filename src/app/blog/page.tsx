@@ -7,16 +7,7 @@ import { SITE_CONFIG } from '@/data/tools';
 export const metadata: Metadata = {
   title: 'Guides, Tutorials & Technical Articles | ihatetools Blog',
   description:
-    'Comprehensive guides and developer tutorials on JSON formatting, password security, QR code best practices, Base64 conversion, SEO meta tags, and online utility tips.',
-  keywords: [
-    'online tools blog',
-    'developer guides',
-    'json formatting tutorial',
-    'qr code guide',
-    'base64 encoding tutorial',
-    'password generator security',
-    'free online tools articles',
-  ],
+    'Developer guides and tutorials on JSON formatting, password security, QR codes, Base64 conversion, SEO meta tags, and free online utilities.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/blog`,
   },
@@ -26,6 +17,14 @@ export const metadata: Metadata = {
     url: `${SITE_CONFIG.url}/blog`,
     siteName: SITE_CONFIG.name,
     type: 'website',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: `${SITE_CONFIG.name} Blog`,
+      },
+    ],
   },
 };
 

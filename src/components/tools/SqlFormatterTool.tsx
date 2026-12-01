@@ -243,7 +243,7 @@ export function SqlFormatterTool() {
 
         {/* Editor Box */}
         <div className="bg-white rounded-3xl p-5 border border-gray-200 shadow-xs">
-          <textarea
+          <textarea aria-label="SqlFormatter textarea"
             value={sql}
             onChange={(e) => setSql(e.target.value)}
             placeholder="Paste your SQL query here..."

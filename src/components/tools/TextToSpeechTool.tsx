@@ -160,7 +160,7 @@ export function TextToSpeechTool() {
             </span>
           </div>
 
-          <textarea
+          <textarea aria-label="TextToSpeech textarea"
             value={text}
             onChange={(e) => setText(e.target.value)}
             rows={5}
@@ -222,7 +222,7 @@ export function TextToSpeechTool() {
               <label className="text-xs font-semibold text-gray-700 block mb-1">
                 Select Voice / Accent ({voices.length} detected)
               </label>
-              <select
+              <select aria-label="TextToSpeech select"
                 value={selectedVoice}
                 onChange={(e) => setSelectedVoice(e.target.value)}
                 className="w-full px-3.5 py-2 text-xs sm:text-sm bg-slate-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#2563EB]"
@@ -242,7 +242,7 @@ export function TextToSpeechTool() {
                   <span>Speed / Rate</span>
                   <span className="font-mono text-blue-600">{rate}x</span>
                 </div>
-                <input
+                <input aria-label="TextToSpeech range"
                   type="range"
                   min="0.5"
                   max="2"
@@ -258,7 +258,7 @@ export function TextToSpeechTool() {
                   <span>Pitch</span>
                   <span className="font-mono text-blue-600">{pitch}</span>
                 </div>
-                <input
+                <input aria-label="TextToSpeech range"
                   type="range"
                   min="0.5"
                   max="1.5"
@@ -274,7 +274,7 @@ export function TextToSpeechTool() {
                   <span>Volume</span>
                   <span className="font-mono text-blue-600">{Math.round(volume * 100)}%</span>
                 </div>
-                <input
+                <input aria-label="TextToSpeech range"
                   type="range"
                   min="0"
                   max="1"

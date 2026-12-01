@@ -663,7 +663,7 @@ export function JsonFormatterTool() {
                 <div className="flex flex-1 items-center gap-2 min-w-[240px]">
                   <div className="relative flex-1">
                     <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" />
-                    <input
+                    <input aria-label="Search text, keys, values in JSON (press Enter to jump)"
                       ref={searchInputRef}
                       type="text"
                       placeholder="Search text, keys, values in JSON (press Enter to jump)..."
@@ -840,7 +840,7 @@ export function JsonFormatterTool() {
               )}
 
               {/* Textarea for typing/editing */}
-              <textarea
+              <textarea aria-label="JsonFormatter textarea"
                 ref={textareaRef}
                 value={inputJson}
                 onChange={(e) => setInputJson(e.target.value)}

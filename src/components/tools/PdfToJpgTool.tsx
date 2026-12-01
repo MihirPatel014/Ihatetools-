@@ -302,7 +302,7 @@ export function PdfToJpgTool() {
                     </label>
                     <span className="text-xs font-bold text-blue-600">{quality}%</span>
                   </div>
-                  <input
+                  <input aria-label="Image Quality"
                     type="range"
                     min="50"
                     max="100"
@@ -395,7 +395,7 @@ export function PdfToJpgTool() {
               <ShieldCheck size={22} />
             </div>
             <div>
-              <h4 className="text-sm font-bold">100% Client-Side Image Rendering</h4>
+              <h2 className="text-sm font-bold">100% Client-Side Image Rendering</h2>
               <p className="text-xs text-slate-400 mt-0.5">
                 Your PDF files are converted directly in your browser. No files are uploaded to any server.
               </p>

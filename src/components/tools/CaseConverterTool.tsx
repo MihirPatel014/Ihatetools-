@@ -194,7 +194,7 @@ export function CaseConverterTool() {
             </div>
           </div>
 
-          <textarea
+          <textarea aria-label="CaseConverter textarea"
             value={text}
             onChange={(e) => setText(e.target.value)}
             placeholder="Type or paste text to transform..."

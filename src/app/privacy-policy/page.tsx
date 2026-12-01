@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     url: `${SITE_CONFIG.url}/privacy-policy`,
     siteName: SITE_CONFIG.name,
     type: 'website',
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,

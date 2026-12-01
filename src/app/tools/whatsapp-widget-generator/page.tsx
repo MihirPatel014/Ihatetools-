@@ -5,14 +5,6 @@ export const metadata: Metadata = {
   title: 'Free WhatsApp Widget Generator | Floating Chat Button for Website',
   description:
     'Generate a free, lightweight floating WhatsApp chat widget for any website. Customize button position, colors, brand messages, pre-filled text, and copy ready-to-paste HTML code.',
-  keywords: [
-    'whatsapp widget generator',
-    'whatsapp chat button',
-    'floating whatsapp button',
-    'click to chat whatsapp widget',
-    'website whatsapp widget',
-    'free whatsapp button html',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/whatsapp-widget-generator',
   },

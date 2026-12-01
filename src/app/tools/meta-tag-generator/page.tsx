@@ -6,14 +6,6 @@ export const metadata: Metadata = {
   title: 'Free Meta Tag Generator | SEO, OpenGraph & Twitter Card Tags | ihatetools',
   description:
     'Generate complete HTML meta tags for SEO, Open Graph, and Twitter Cards instantly. Preview your Google search snippet and copy ready-to-paste tags.',
-  keywords: [
-    'meta tag generator',
-    'seo meta tags',
-    'opengraph generator',
-    'twitter card generator',
-    'google serp preview',
-    'html meta tags',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/meta-tag-generator`,
   },

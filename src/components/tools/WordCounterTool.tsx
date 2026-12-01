@@ -197,7 +197,7 @@ export function WordCounterTool() {
             </div>
           </div>
 
-          <textarea
+          <textarea aria-label="WordCounter textarea"
             value={text}
             onChange={(e) => setText(e.target.value)}
             placeholder="Type or paste your text here..."

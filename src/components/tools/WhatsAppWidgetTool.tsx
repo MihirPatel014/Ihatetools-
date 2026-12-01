@@ -130,7 +130,7 @@ export function WhatsAppWidgetTool() {
             <div className="space-y-4 text-xs sm:text-sm">
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">WhatsApp Phone Number (with Country Code)</label>
-                <input
+                <input aria-label="WhatsApp Phone Number (with Country Code)"
                   type="text"
                   value={phoneNumber}
                   onChange={(e) => setPhoneNumber(e.target.value)}
@@ -142,7 +142,7 @@ export function WhatsAppWidgetTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Button Call-To-Action Text</label>
-                <input
+                <input aria-label="Button Call-To-Action Text"
                   type="text"
                   value={callToAction}
                   onChange={(e) => setCallToAction(e.target.value)}
@@ -153,7 +153,7 @@ export function WhatsAppWidgetTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Pre-filled Chat Message (Sent by Customer)</label>
-                <textarea
+                <textarea aria-label="Pre-filled Chat Message (Sent by Customer)"
                   value={prefilledMessage}
                   onChange={(e) => setPrefilledMessage(e.target.value)}
                   rows={2}
@@ -190,13 +190,13 @@ export function WhatsAppWidgetTool() {
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Button Color</label>
                   <div className="flex items-center gap-2">
-                    <input
+                    <input aria-label="Button Color"
                       type="color"
                       value={themeColor}
                       onChange={(e) => setThemeColor(e.target.value)}
                       className="w-10 h-8 p-0.5 rounded-lg border border-gray-200 cursor-pointer bg-transparent"
                     />
-                    <input
+                    <input aria-label="WhatsAppWidget text"
                       type="text"
                       value={themeColor}
                       onChange={(e) => setThemeColor(e.target.value)}

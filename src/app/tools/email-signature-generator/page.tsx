@@ -5,13 +5,6 @@ export const metadata: Metadata = {
   title: 'Free HTML Email Signature Generator | Gmail, Outlook & Apple Mail',
   description:
     'Design professional HTML email signatures for Gmail, Outlook, Apple Mail, and Yahoo. Customize company logo, phone, website, and social links with 1-click HTML copy.',
-  keywords: [
-    'email signature generator',
-    'html email signature',
-    'free email signature maker',
-    'gmail email signature',
-    'outlook email signature',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/email-signature-generator',
   },

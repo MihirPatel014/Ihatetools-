@@ -137,7 +137,7 @@ export function EmailSignatureTool() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Full Name</label>
-                <input
+                <input aria-label="Full Name"
                   type="text"
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
@@ -147,7 +147,7 @@ export function EmailSignatureTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Job Title</label>
-                <input
+                <input aria-label="Job Title"
                   type="text"
                   value={jobTitle}
                   onChange={(e) => setJobTitle(e.target.value)}
@@ -157,7 +157,7 @@ export function EmailSignatureTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Company Name</label>
-                <input
+                <input aria-label="Company Name"
                   type="text"
                   value={company}
                   onChange={(e) => setCompany(e.target.value)}
@@ -167,7 +167,7 @@ export function EmailSignatureTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Email Address</label>
-                <input
+                <input aria-label="Email Address"
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -177,7 +177,7 @@ export function EmailSignatureTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Phone Number</label>
-                <input
+                <input aria-label="Phone Number"
                   type="tel"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
@@ -187,7 +187,7 @@ export function EmailSignatureTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Website URL</label>
-                <input
+                <input aria-label="Website URL"
                   type="url"
                   value={website}
                   onChange={(e) => setWebsite(e.target.value)}
@@ -197,7 +197,7 @@ export function EmailSignatureTool() {
 
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Avatar / Logo Image URL</label>
-                <input
+                <input aria-label="Avatar / Logo Image URL"
                   type="url"
                   value={avatarUrl}
                   onChange={(e) => setAvatarUrl(e.target.value)}
@@ -208,13 +208,13 @@ export function EmailSignatureTool() {
               <div>
                 <label className="font-semibold text-gray-700 block mb-1">Accent Border Color</label>
                 <div className="flex items-center gap-2">
-                  <input
+                  <input aria-label="Accent Border Color"
                     type="color"
                     value={accentColor}
                     onChange={(e) => setAccentColor(e.target.value)}
                     className="w-10 h-8 p-0.5 rounded-lg border border-gray-200 cursor-pointer bg-transparent"
                   />
-                  <input
+                  <input aria-label="EmailSignature text"
                     type="text"
                     value={accentColor}
                     onChange={(e) => setAccentColor(e.target.value)}

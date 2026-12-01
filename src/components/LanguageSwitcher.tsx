@@ -228,6 +228,7 @@ export function LanguageSwitcher({ isMobile = false }: LanguageSwitcherProps) {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search language or code..."
+              aria-label="Search language or code"
               className="w-full pl-8 pr-7 py-1.5 text-xs bg-gray-50 border border-gray-200 rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:border-blue-500 focus:bg-white"
               autoFocus
             />

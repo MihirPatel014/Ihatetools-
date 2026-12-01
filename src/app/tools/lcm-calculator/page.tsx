@@ -10,17 +10,6 @@ export const metadata: Metadata = {
   title: 'Free LCM Calculator (Least Common Multiple) | 4 Step-by-Step Methods',
   description:
     'Calculate the Least Common Multiple (LCM) of 2 to 10 numbers online. View complete step-by-step proofs using Prime Factorization, Ladder Division, Listing Multiples, and the Euclidean GCD Formula.',
-  keywords: [
-    'lcm calculator',
-    'least common multiple',
-    'lowest common multiple calculator',
-    'find lcm online',
-    'lcm prime factorization',
-    'least common denominator calculator',
-    'lcd calculator',
-    'lcm step by step',
-    'math calculators online',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/lcm-calculator`,
   },

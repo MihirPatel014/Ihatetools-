@@ -6,14 +6,6 @@ export const metadata: Metadata = {
   title: 'Free PDF Splitter | Extract PDF Pages Online | ihatetools',
   description:
     'Split PDF files by page range or extract individual pages online for free. No software needed, works entirely in your browser.',
-  keywords: [
-    'split pdf',
-    'extract pdf pages',
-    'cut pdf online',
-    'separate pdf pages',
-    'free pdf splitter',
-    'split pdf without upload',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/split-pdf`,
   },

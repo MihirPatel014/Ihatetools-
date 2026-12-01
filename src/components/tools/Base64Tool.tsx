@@ -303,7 +303,7 @@ export function Base64Tool() {
                 </span>
               </div>
 
-              <textarea
+              <textarea aria-label="Base64 textarea"
                 value={inputData}
                 onChange={(e) => setInputData(e.target.value)}
                 placeholder={mode === 'encode' ? 'Enter text to encode into Base64...' : 'Enter Base64 string to decode...'}

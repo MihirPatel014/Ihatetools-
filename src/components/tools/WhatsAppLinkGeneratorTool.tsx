@@ -224,7 +224,7 @@ export function WhatsAppLinkGeneratorTool() {
               <div className={`flex gap-2 ${bulkMode ? 'mb-4' : ''}`}>
                 {/* Country code selector */}
                 <div className="relative">
-                  <select
+                  <select aria-label="WhatsAppLinkGenerator select"
                     value={dialCode}
                     onChange={(e) => setDialCode(e.target.value)}
                     className="appearance-none h-11 pl-3 pr-8 bg-slate-50 border border-slate-200 rounded-xl
@@ -246,7 +246,7 @@ export function WhatsAppLinkGeneratorTool() {
 
                 {/* Phone input (single mode only) */}
                 {!bulkMode && (
-                  <input
+                  <input aria-label="WhatsAppLinkGenerator tel"
                     type="tel"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
@@ -264,7 +264,7 @@ export function WhatsAppLinkGeneratorTool() {
                   <label className="block text-sm font-semibold text-slate-700 mb-1.5">
                     Phone Numbers <span className="text-slate-400 font-normal">(one per line, without country code)</span>
                   </label>
-                  <textarea
+                  <textarea aria-label="Phone Numbers (one per line, without country code)"
                     rows={6}
                     value={bulkNumbers}
                     onChange={(e) => setBulkNumbers(e.target.value)}
@@ -292,7 +292,7 @@ export function WhatsAppLinkGeneratorTool() {
                   {msgChars}/{MAX_MSG_CHARS}
                 </span>
               </div>
-              <textarea
+              <textarea aria-label="WhatsAppLinkGenerator textarea"
                 rows={4}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}

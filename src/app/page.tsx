@@ -20,14 +20,30 @@ import { getAllPosts } from '@/data/blog';
 export const metadata: Metadata = {
   title: `${SITE_CONFIG.name} — Free Online Tools for Developers & Everyone`,
   description:
-    'Free, private, and instant online tools: JSON formatter, QR code generator, password generator, Base64 encoder, word counter, JWT debugger, PDF tools, and more. No signup required.',
+    'Free, private, browser-based online tools: JSON formatter, QR code generator, password maker, PDF tools, and more. Instant results, no signup.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: `${SITE_CONFIG.name} — 100+ Free Online Tools`,
+    title: `${SITE_CONFIG.name} — Free Online Tools for Developers & Everyone`,
     description:
-      'Free, client-side tools for developers and businesses. JSON formatter, QR code generator, password generator, and more.',
+      'Free, private, browser-based online tools: JSON formatter, QR code generator, password maker, PDF tools, and more. Instant results, no signup.',
     url: SITE_CONFIG.url,
+    siteName: SITE_CONFIG.name,
     type: 'website',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: `${SITE_CONFIG.name} — Free Online Tools for Everyone`,
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${SITE_CONFIG.name} — Free Online Tools for Developers & Everyone`,
+    description:
+      'Free, private, browser-based online tools: JSON formatter, QR code generator, password maker, PDF tools, and more.',
+    images: ['/og-image.png'],
   },
 };
 
@@ -185,9 +201,9 @@ export default function HomePage() {
                       }}
                     />
                   </div>
-                  <h3 className="font-semibold text-gray-900 text-sm mb-1 group-hover:text-blue-600 transition-colors">
+                  <h2 className="font-semibold text-gray-900 text-sm mb-1 group-hover:text-blue-600 transition-colors">
                     {tool.name}
-                  </h3>
+                  </h2>
                   <p className="text-xs text-gray-500 line-clamp-2 leading-relaxed">
                     {tool.shortDescription}
                   </p>

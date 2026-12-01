@@ -6,15 +6,6 @@ export const metadata: Metadata = {
   title: 'Free Schema JSON-LD Generator | Structured Data Builder | ihatetools',
   description:
     'Generate Google-compliant JSON-LD structured data for FAQ, Article, Organization, and SoftwareApplication schemas. Boost rich search results instantly.',
-  keywords: [
-    'schema generator',
-    'json-ld generator',
-    'structured data builder',
-    'faq schema generator',
-    'article schema generator',
-    'google rich snippets',
-    'seo schema markup',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/schema-generator`,
   },

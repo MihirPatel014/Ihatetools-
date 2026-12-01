@@ -193,7 +193,7 @@ export function MergePdfTool() {
                   : 'border-slate-300 hover:border-blue-400 hover:bg-slate-50/50'
               }`}
             >
-              <input
+              <input aria-label="MergePdf file"
                 ref={fileInputRef}
                 type="file"
                 multiple
@@ -225,7 +225,7 @@ export function MergePdfTool() {
                   <p className="text-xs text-slate-500">Total size: {formatSize(totalSize)}</p>
                 </div>
                 <div className="flex items-center gap-2">
-                  <input
+                  <input aria-label="MergePdf file"
                     ref={fileInputRef}
                     type="file"
                     multiple
@@ -385,7 +385,7 @@ export function MergePdfTool() {
               <ShieldCheck size={22} />
             </div>
             <div>
-              <h4 className="text-sm font-bold">100% Client-Side PDF Processing</h4>
+              <h2 className="text-sm font-bold">100% Client-Side PDF Processing</h2>
               <p className="text-xs text-slate-400 mt-0.5">
                 Your PDF files never leave your computer. No data is uploaded or logged.
               </p>

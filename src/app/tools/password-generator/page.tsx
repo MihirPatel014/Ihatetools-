@@ -5,14 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Password Generator | Strong Random Password Maker | ihatetools',
   description:
     'Free online password generator. Generate ultra-secure, cryptographically random passwords with custom lengths, uppercase/lowercase letters, digits, symbols, and no confusing characters.',
-  keywords: [
-    'password generator',
-    'random password generator',
-    'secure password generator',
-    'strong password maker',
-    'generate password online',
-    'crypto password generator',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/password-generator',
   },

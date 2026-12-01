@@ -225,7 +225,7 @@ export function JwtDebuggerTool() {
               </div>
             </div>
 
-            <textarea
+            <textarea aria-label="JwtDebugger textarea"
               value={token}
               onChange={(e) => setToken(e.target.value)}
               placeholder="Paste JWT here (e.g. eyJhbGciOi...)"

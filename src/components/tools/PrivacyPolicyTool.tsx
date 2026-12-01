@@ -253,7 +253,7 @@ If you have any questions, suggestions, or concerns regarding this Privacy Polic
               <div className="space-y-3 text-xs sm:text-sm">
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Company / Business Name</label>
-                  <input
+                  <input aria-label="Company / Business Name"
                     type="text"
                     value={companyName}
                     onChange={(e) => setCompanyName(e.target.value)}
@@ -263,7 +263,7 @@ If you have any questions, suggestions, or concerns regarding this Privacy Polic
 
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Website Name</label>
-                  <input
+                  <input aria-label="Website Name"
                     type="text"
                     value={websiteName}
                     onChange={(e) => setWebsiteName(e.target.value)}
@@ -273,7 +273,7 @@ If you have any questions, suggestions, or concerns regarding this Privacy Polic
 
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Website URL</label>
-                  <input
+                  <input aria-label="Website URL"
                     type="url"
                     value={websiteUrl}
                     onChange={(e) => setWebsiteUrl(e.target.value)}
@@ -283,7 +283,7 @@ If you have any questions, suggestions, or concerns regarding this Privacy Polic
 
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Privacy Contact Email</label>
-                  <input
+                  <input aria-label="Privacy Contact Email"
                     type="email"
                     value={contactEmail}
                     onChange={(e) => setContactEmail(e.target.value)}

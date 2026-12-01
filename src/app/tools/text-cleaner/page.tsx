@@ -5,21 +5,6 @@ export const metadata: Metadata = {
   title: 'Clean Text & Text Formatting Online | Free Text Cleaner Tool',
   description:
     'Free online text cleaner and text formatting tool. Remove extra whitespace, strip HTML tags and attributes, eliminate duplicate lines, decode entities, change letter case, remove non-ASCII/emojis, convert quotes, and find-replace in your browser.',
-  keywords: [
-    'clean text',
-    'text cleaner',
-    'text formatting online',
-    'remove extra spaces',
-    'strip html tags',
-    'remove duplicate lines',
-    'remove emojis online',
-    'unescape html tags',
-    'remove letter accents',
-    'decode html entities',
-    'smart quotes to regular',
-    'find and replace online',
-    'free text unformatter',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/text-cleaner',
   },

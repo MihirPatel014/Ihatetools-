@@ -5,13 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Contact Form Generator | Create HTML Contact Forms Online',
   description:
     'Free online contact form generator. Create responsive HTML/CSS contact forms with custom fields, validation, and ready-to-paste embed code. Compatible with WordPress, Webflow, and Shopify.',
-  keywords: [
-    'contact form generator',
-    'free contact form maker',
-    'html contact form',
-    'responsive form builder',
-    'embed contact form html',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/contact-form-generator',
   },

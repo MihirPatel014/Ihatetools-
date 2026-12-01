@@ -5,15 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Online Case Converter | Title Case, camelCase, UPPERCASE & snake_case',
   description:
     'Convert text case online instantly. Transform between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, and kebab-case. 100% free.',
-  keywords: [
-    'case converter',
-    'convert case',
-    'title case converter',
-    'camelcase converter',
-    'snake case converter',
-    'kebab case converter',
-    'uppercase to lowercase',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/case-converter',
   },

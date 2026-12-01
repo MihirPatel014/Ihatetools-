@@ -350,7 +350,7 @@ export function CompressPdfTool() {
               <ShieldCheck size={22} />
             </div>
             <div>
-              <h4 className="text-sm font-bold">100% Private Client-Side Processing</h4>
+              <h2 className="text-sm font-bold">100% Private Client-Side Processing</h2>
               <p className="text-xs text-slate-400 mt-0.5">
                 Your PDF file is processed entirely in your web browser. Zero server uploads.
               </p>

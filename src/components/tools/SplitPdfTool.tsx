@@ -260,7 +260,7 @@ export function SplitPdfTool() {
                   <label className="text-xs font-semibold text-slate-700 block mb-1">
                     Enter Page Ranges (comma separated)
                   </label>
-                  <input
+                  <input aria-label="Enter Page Ranges (comma separated)"
                     type="text"
                     value={rangeInput}
                     onChange={(e) => setRangeInput(e.target.value)}
@@ -351,7 +351,7 @@ export function SplitPdfTool() {
               <ShieldCheck size={22} />
             </div>
             <div>
-              <h4 className="text-sm font-bold">100% Client-Side Processing</h4>
+              <h2 className="text-sm font-bold">100% Client-Side Processing</h2>
               <p className="text-xs text-slate-400 mt-0.5">
                 Your PDF files are extracted and processed locally in your browser. Never uploaded.
               </p>

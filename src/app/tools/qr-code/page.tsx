@@ -5,19 +5,6 @@ export const metadata: Metadata = {
   title: 'Free QR Code Generator | Create Custom QR Codes Online (PNG & SVG)',
   description:
     'Free online QR code generator. Create custom QR codes for URLs, WiFi networks, vCard contacts, WhatsApp chats, and UPI payments. Custom colors, sizes up to 1024px, error correction, and instant PNG/SVG vector download with no watermarks.',
-  keywords: [
-    'qr code generator',
-    'free qr code generator',
-    'custom qr code maker',
-    'wifi qr code',
-    'vcard qr code generator',
-    'whatsapp qr code',
-    'upi payment qr code',
-    'qr code png download',
-    'qr code svg download',
-    'qr code generator no signup',
-    'no watermark qr code',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/qr-code',
   },

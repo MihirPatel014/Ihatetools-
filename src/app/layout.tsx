@@ -5,6 +5,7 @@ import './globals.css';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { Toaster } from 'sonner';
+import { Analytics } from '@vercel/analytics/next';
 import { SITE_CONFIG } from '@/data/tools';
 
 const geistSans = Geist({
@@ -26,21 +27,6 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
-  keywords: [
-    'free online tools',
-    'developer tools',
-    'json formatter',
-    'base64 encoder',
-    'password generator',
-    'qr code generator',
-    'text tools',
-    'pdf tools',
-    'seo tools',
-    'word counter',
-    'uuid generator',
-    'jwt debugger',
-    'online utilities',
-  ],
   alternates: {
     canonical: '/',
   },
@@ -150,6 +136,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Footer />
         <Toaster position="bottom-right" richColors />
+        <Analytics />
 
         {/* Google Translate Element Script & Initializer */}
         <Script
@@ -167,6 +154,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     },
                     'google_translate_element'
                   );
+                  setTimeout(function() {
+                    var el = document.getElementById('google_translate_element');
+                    if (el) {
+                      el.querySelectorAll('img').forEach(function(img) {
+                        if (!img.hasAttribute('alt')) img.setAttribute('alt', '');
+                      });
+                      el.querySelectorAll('select').forEach(function(sel) {
+                        if (!sel.hasAttribute('aria-label')) sel.setAttribute('aria-label', 'Website language');
+                      });
+                    }
+                  }, 500);
                 }
               }
             `,

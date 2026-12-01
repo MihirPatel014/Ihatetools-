@@ -235,7 +235,7 @@ export function PasswordGeneratorTool() {
                 {length} chars
               </span>
             </div>
-            <input
+            <input aria-label="PasswordGenerator range"
               type="range"
               min="6"
               max="64"

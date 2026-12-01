@@ -29,7 +29,7 @@ export const SITE_CONFIG = {
   name: 'ihatetools',
   tagline: 'Free Online Tools for Everyone',
   description:
-    'ihatetools is your go-to suite of 100% free, private, and instant online tools for developers, marketers, and business owners. No signup. No data leaks. Just tools.',
+    'ihatetools is your suite of 100% free, private, instant online tools for developers, marketers, and teams. No signup, no tracking, zero uploads.',
   url: 'https://ihatetools.online',
   twitterHandle: '@ihatetools',
 };

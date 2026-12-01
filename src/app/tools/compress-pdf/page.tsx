@@ -6,14 +6,6 @@ export const metadata: Metadata = {
   title: 'Free PDF Compressor | Reduce PDF File Size Online | ihatetools',
   description:
     'Compress PDF files online for free. Reduce PDF size while maintaining maximum quality, directly in your browser. No upload to servers needed.',
-  keywords: [
-    'compress pdf',
-    'reduce pdf size',
-    'shrink pdf online',
-    'pdf optimizer free',
-    'client side pdf compression',
-    'compress pdf without upload',
-  ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/compress-pdf`,
   },

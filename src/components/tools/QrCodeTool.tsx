@@ -355,7 +355,7 @@ export function QrCodeTool() {
               {activeTab === 'url' && (
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-700">Website URL</label>
-                  <input
+                  <input aria-label="Website URL"
                     type="url"
                     value={urlInput}
                     onChange={(e) => setUrlInput(e.target.value)}
@@ -370,7 +370,7 @@ export function QrCodeTool() {
               {activeTab === 'text' && (
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-700">Plain Text Message</label>
-                  <textarea
+                  <textarea aria-label="Plain Text Message"
                     value={textInput}
                     onChange={(e) => setTextInput(e.target.value)}
                     rows={4}
@@ -385,7 +385,7 @@ export function QrCodeTool() {
                 <div className="space-y-3">
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Network Name (SSID)</label>
-                    <input
+                    <input aria-label="Network Name (SSID)"
                       type="text"
                       value={wifiSsid}
                       onChange={(e) => setWifiSsid(e.target.value)}
@@ -396,7 +396,7 @@ export function QrCodeTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
                       <label className="text-xs font-semibold text-gray-700">Password</label>
-                      <input
+                      <input aria-label="Password"
                         type="text"
                         value={wifiPassword}
                         onChange={(e) => setWifiPassword(e.target.value)}
@@ -406,7 +406,7 @@ export function QrCodeTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-gray-700">Encryption</label>
-                      <select
+                      <select aria-label="Encryption"
                         value={wifiEncryption}
                         onChange={(e) => setWifiEncryption(e.target.value as any)}
                         className="w-full px-3 py-2 text-sm bg-slate-50 border border-gray-200 rounded-xl focus:outline-hidden focus:ring-2 focus:ring-[#2563EB]"
@@ -434,7 +434,7 @@ export function QrCodeTool() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Full Name</label>
-                    <input
+                    <input aria-label="Full Name"
                       type="text"
                       value={vcardName}
                       onChange={(e) => setVcardName(e.target.value)}
@@ -444,7 +444,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Company / Organization</label>
-                    <input
+                    <input aria-label="Company / Organization"
                       type="text"
                       value={vcardOrg}
                       onChange={(e) => setVcardOrg(e.target.value)}
@@ -454,7 +454,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Phone Number</label>
-                    <input
+                    <input aria-label="Phone Number"
                       type="tel"
                       value={vcardPhone}
                       onChange={(e) => setVcardPhone(e.target.value)}
@@ -464,7 +464,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Email Address</label>
-                    <input
+                    <input aria-label="Email Address"
                       type="email"
                       value={vcardEmail}
                       onChange={(e) => setVcardEmail(e.target.value)}
@@ -474,7 +474,7 @@ export function QrCodeTool() {
                   </div>
                   <div className="sm:col-span-2">
                     <label className="text-xs font-semibold text-gray-700">Website URL</label>
-                    <input
+                    <input aria-label="Website URL"
                       type="url"
                       value={vcardUrl}
                       onChange={(e) => setVcardUrl(e.target.value)}
@@ -490,7 +490,7 @@ export function QrCodeTool() {
                 <div className="space-y-3">
                   <div>
                     <label className="text-xs font-semibold text-gray-700">WhatsApp Phone Number (with country code)</label>
-                    <input
+                    <input aria-label="WhatsApp Phone Number (with country code)"
                       type="text"
                       value={waPhone}
                       onChange={(e) => setWaPhone(e.target.value)}
@@ -500,7 +500,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Pre-filled Chat Message</label>
-                    <textarea
+                    <textarea aria-label="Pre-filled Chat Message"
                       value={waMessage}
                       onChange={(e) => setWaMessage(e.target.value)}
                       rows={3}
@@ -517,7 +517,7 @@ export function QrCodeTool() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
                       <label className="text-xs font-semibold text-gray-700">UPI ID / VPA</label>
-                      <input
+                      <input aria-label="UPI ID / VPA"
                         type="text"
                         value={upiId}
                         onChange={(e) => setUpiId(e.target.value)}
@@ -527,7 +527,7 @@ export function QrCodeTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-gray-700">Payee Name</label>
-                      <input
+                      <input aria-label="Payee Name"
                         type="text"
                         value={upiName}
                         onChange={(e) => setUpiName(e.target.value)}
@@ -537,7 +537,7 @@ export function QrCodeTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-gray-700">Amount (INR ₹, Optional)</label>
-                      <input
+                      <input aria-label="Amount (INR ₹, Optional)"
                         type="number"
                         value={upiAmount}
                         onChange={(e) => setUpiAmount(e.target.value)}
@@ -547,7 +547,7 @@ export function QrCodeTool() {
                     </div>
                     <div>
                       <label className="text-xs font-semibold text-gray-700">Note / Reference (Optional)</label>
-                      <input
+                      <input aria-label="Note / Reference (Optional)"
                         type="text"
                         value={upiNote}
                         onChange={(e) => setUpiNote(e.target.value)}
@@ -567,7 +567,7 @@ export function QrCodeTool() {
                 <div className="space-y-3">
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Recipient Email</label>
-                    <input
+                    <input aria-label="Recipient Email"
                       type="email"
                       value={emailTo}
                       onChange={(e) => setEmailTo(e.target.value)}
@@ -577,7 +577,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Subject</label>
-                    <input
+                    <input aria-label="Subject"
                       type="text"
                       value={emailSubject}
                       onChange={(e) => setEmailSubject(e.target.value)}
@@ -587,7 +587,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Email Message Body</label>
-                    <textarea
+                    <textarea aria-label="Email Message Body"
                       value={emailBody}
                       onChange={(e) => setEmailBody(e.target.value)}
                       rows={3}
@@ -602,7 +602,7 @@ export function QrCodeTool() {
               {activeTab === 'phone' && (
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-700">Phone Number to Dial</label>
-                  <input
+                  <input aria-label="Phone Number to Dial"
                     type="tel"
                     value={phoneNumber}
                     onChange={(e) => setPhoneNumber(e.target.value)}
@@ -618,7 +618,7 @@ export function QrCodeTool() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Latitude</label>
-                    <input
+                    <input aria-label="Latitude"
                       type="text"
                       value={locLat}
                       onChange={(e) => setLocLat(e.target.value)}
@@ -628,7 +628,7 @@ export function QrCodeTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-gray-700">Longitude</label>
-                    <input
+                    <input aria-label="Longitude"
                       type="text"
                       value={locLng}
                       onChange={(e) => setLocLng(e.target.value)}
@@ -650,7 +650,7 @@ export function QrCodeTool() {
                 {/* Size */}
                 <div className="space-y-1.5">
                   <label className="text-xs font-semibold text-gray-700">Resolution ({size}px)</label>
-                  <select
+                  <select aria-label="QrCode select"
                     value={size}
                     onChange={(e) => setSize(Number(e.target.value))}
                     className="w-full px-3 py-2 text-xs bg-slate-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#2563EB]"
@@ -691,13 +691,13 @@ export function QrCodeTool() {
                 <div className="space-y-1.5">
                   <label className="text-xs font-semibold text-gray-700">Foreground Color</label>
                   <div className="flex items-center gap-2">
-                    <input
+                    <input aria-label="Foreground Color"
                       type="color"
                       value={darkColor}
                       onChange={(e) => setDarkColor(e.target.value)}
                       className="w-9 h-8 p-0.5 rounded-lg border border-gray-200 cursor-pointer bg-transparent"
                     />
-                    <input
+                    <input aria-label="QrCode text"
                       type="text"
                       value={darkColor}
                       onChange={(e) => setDarkColor(e.target.value)}
@@ -710,13 +710,13 @@ export function QrCodeTool() {
                 <div className="space-y-1.5">
                   <label className="text-xs font-semibold text-gray-700">Background Color</label>
                   <div className="flex items-center gap-2">
-                    <input
+                    <input aria-label="Background Color"
                       type="color"
                       value={lightColor}
                       onChange={(e) => setLightColor(e.target.value)}
                       className="w-9 h-8 p-0.5 rounded-lg border border-gray-200 cursor-pointer bg-transparent"
                     />
-                    <input
+                    <input aria-label="QrCode text"
                       type="text"
                       value={lightColor}
                       onChange={(e) => setLightColor(e.target.value)}

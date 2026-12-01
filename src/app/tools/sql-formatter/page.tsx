@@ -5,15 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Online SQL Query Formatter & Beautifier | ihatetools',
   description:
     'Beautify, indent, and format messy SQL queries online. Supports PostgreSQL, MySQL, SQLite, T-SQL with keyword capitalization and minification. 100% browser execution.',
-  keywords: [
-    'sql formatter',
-    'sql beautifier',
-    'format sql online',
-    'sql prettify',
-    'mysql formatter',
-    'postgres formatter',
-    'free developer tools',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/sql-formatter',
   },

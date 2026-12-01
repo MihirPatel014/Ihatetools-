@@ -6,18 +6,7 @@ import { SITE_CONFIG, TOOLS } from '@/data/tools';
 export const metadata: Metadata = {
   title: `Free Online Tools & Developer Utilities — ${SITE_CONFIG.name}`,
   description:
-    'Browse 100+ free online developer tools, PDF converters, text formatters, and automation utilities. 100% private, client-side, no signup required.',
-  keywords: [
-    'free online tools',
-    'developer tools',
-    'json formatter',
-    'online utilities',
-    'pdf tools',
-    'base64 encoder',
-    'jwt debugger',
-    'seo tools',
-    'whatsapp tools',
-  ],
+    'Browse 25+ free online developer tools, PDF converters, text formatters, and SEO utilities. 100% private, client-side, no signup required.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools`,
   },
@@ -28,6 +17,14 @@ export const metadata: Metadata = {
     url: `${SITE_CONFIG.url}/tools`,
     siteName: SITE_CONFIG.name,
     type: 'website',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: `${SITE_CONFIG.name} Tools Directory`,
+      },
+    ],
   },
 };
 

@@ -5,14 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Online UUID / GUID Bulk Generator (v4 & v7) | ihatetools',
   description:
     'Generate cryptographically random UUID v4 and time-sortable UUID v7 in bulk online. Customize uppercase, braces, and hyphens. 100% browser-native execution using Web Crypto API.',
-  keywords: [
-    'uuid generator',
-    'guid generator',
-    'uuid v4',
-    'uuid v7',
-    'bulk uuid generator',
-    'free developer tools',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/uuid-generator',
   },

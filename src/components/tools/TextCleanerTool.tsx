@@ -612,7 +612,7 @@ export function TextCleanerTool() {
               </button>
             </div>
 
-            <textarea
+            <textarea aria-label="TextCleaner textarea"
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
               placeholder="Paste or type your raw uncleaned text here..."
@@ -1244,7 +1244,7 @@ export function TextCleanerTool() {
                   className="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-center p-3 rounded-2xl bg-slate-50/80 border border-slate-200"
                 >
                   <div className="sm:col-span-4">
-                    <input
+                    <input aria-label="TextCleaner text"
                       type="text"
                       placeholder={`Find text ${idx + 1}...`}
                       value={rule.find}
@@ -1253,7 +1253,7 @@ export function TextCleanerTool() {
                     />
                   </div>
                   <div className="sm:col-span-4">
-                    <input
+                    <input aria-label="Replace with"
                       type="text"
                       placeholder="Replace with..."
                       value={rule.replace}

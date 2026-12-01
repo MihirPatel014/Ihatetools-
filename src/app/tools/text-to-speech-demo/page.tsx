@@ -5,13 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Text to Speech Demo | Natural Voice AI Reader Online',
   description:
     'Free online text to speech converter. Convert written scripts into natural sounding human voices directly in your browser with custom pitch, speed, and accents.',
-  keywords: [
-    'text to speech demo',
-    'tts online free',
-    'voice synthesizer',
-    'free speech reader',
-    'natural sounding voice generator',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/text-to-speech-demo',
   },

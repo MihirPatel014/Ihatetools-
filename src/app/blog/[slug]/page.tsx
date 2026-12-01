@@ -31,7 +31,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `${post.title} | ihatetools Guides`,
     description: post.description,
-    keywords: post.tags,
     authors: [{ name: post.author }],
     alternates: {
       canonical: articleUrl,
@@ -205,10 +204,10 @@ async function BlogPostContent({ params }: PageProps) {
 
           {/* Tags */}
           <div className="mt-12 pt-6 border-t border-slate-100 dark:border-slate-800">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
               <Tag className="w-3.5 h-3.5" />
               Related Topics
-            </h4>
+            </h2>
             <div className="flex flex-wrap gap-2">
               {post.tags.map((tag) => (
                 <span
@@ -229,7 +228,7 @@ async function BlogPostContent({ params }: PageProps) {
               <Sparkles className="w-3.5 h-3.5" />
               100% Free &amp; Browser-Native
             </div>
-            <h3 className="text-2xl font-bold mb-1">Try Our Online Tools</h3>
+            <h2 className="text-2xl font-bold mb-1">Try Our Online Tools</h2>
             <p className="text-indigo-100 text-sm max-w-md">
               Need to test JSON, generate a QR code, decode Base64, or create safe passwords right now?
             </p>

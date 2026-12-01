@@ -209,7 +209,7 @@ ${fields
               <div className="space-y-3 text-xs sm:text-sm">
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Form Heading</label>
-                  <input
+                  <input aria-label="Form Heading"
                     type="text"
                     value={formTitle}
                     onChange={(e) => setFormTitle(e.target.value)}
@@ -219,7 +219,7 @@ ${fields
 
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Subtitle / Instructions</label>
-                  <input
+                  <input aria-label="Subtitle / Instructions"
                     type="text"
                     value={formSubtitle}
                     onChange={(e) => setFormSubtitle(e.target.value)}
@@ -229,7 +229,7 @@ ${fields
 
                 <div>
                   <label className="font-semibold text-gray-700 block mb-1">Action URL (Formspree, Getform, or API)</label>
-                  <input
+                  <input aria-label="Action URL (Formspree, Getform, or API)"
                     type="text"
                     value={actionUrl}
                     onChange={(e) => setActionUrl(e.target.value)}
@@ -241,7 +241,7 @@ ${fields
                 <div className="grid grid-cols-2 gap-3 pt-1">
                   <div>
                     <label className="font-semibold text-gray-700 block mb-1">Submit Button Text</label>
-                    <input
+                    <input aria-label="Submit Button Text"
                       type="text"
                       value={buttonText}
                       onChange={(e) => setButtonText(e.target.value)}
@@ -252,13 +252,13 @@ ${fields
                   <div>
                     <label className="font-semibold text-gray-700 block mb-1">Accent Button Color</label>
                     <div className="flex items-center gap-2">
-                      <input
+                      <input aria-label="Accent Button Color"
                         type="color"
                         value={accentColor}
                         onChange={(e) => setAccentColor(e.target.value)}
                         className="w-10 h-8 p-0.5 rounded-lg border border-gray-200 cursor-pointer bg-transparent"
                       />
-                      <input
+                      <input aria-label="ContactFormGenerator text"
                         type="text"
                         value={accentColor}
                         onChange={(e) => setAccentColor(e.target.value)}
@@ -309,7 +309,7 @@ ${fields
                     <div className="grid grid-cols-2 gap-2">
                       <div>
                         <label className="text-[11px] text-gray-500 font-semibold block mb-0.5">Label</label>
-                        <input
+                        <input aria-label="Label"
                           type="text"
                           value={field.label}
                           onChange={(e) => updateField(field.id, 'label', e.target.value)}
@@ -319,7 +319,7 @@ ${fields
 
                       <div>
                         <label className="text-[11px] text-gray-500 font-semibold block mb-0.5">Input Type</label>
-                        <select
+                        <select aria-label="Input Type"
                           value={field.type}
                           onChange={(e) => updateField(field.id, 'type', e.target.value)}
                           className="w-full px-2 py-1 bg-white border border-gray-200 rounded-lg text-xs"
@@ -335,7 +335,7 @@ ${fields
                     <div className="grid grid-cols-2 gap-2">
                       <div>
                         <label className="text-[11px] text-gray-500 font-semibold block mb-0.5">Placeholder</label>
-                        <input
+                        <input aria-label="Placeholder"
                           type="text"
                           value={field.placeholder}
                           onChange={(e) => updateField(field.id, 'placeholder', e.target.value)}

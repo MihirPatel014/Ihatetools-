@@ -5,14 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Online Word & Character Counter | Reading Time & Keyword Density',
   description:
     'Real-time online word counter, character counter with and without spaces, sentence counter, estimated reading and speaking time, and keyword frequency analyzer.',
-  keywords: [
-    'word counter',
-    'character counter',
-    'word count online',
-    'reading time calculator',
-    'keyword density',
-    'free text tools',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/word-counter',
   },

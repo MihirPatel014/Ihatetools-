@@ -236,7 +236,7 @@ export function MetaTagGeneratorTool() {
                       {form.title.length} / 60 chars
                     </span>
                   </div>
-                  <input
+                  <input aria-label="Page Title"
                     type="text"
                     value={form.title}
                     onChange={(e) => update('title', e.target.value)}
@@ -253,7 +253,7 @@ export function MetaTagGeneratorTool() {
                       {form.description.length} / 160 chars
                     </span>
                   </div>
-                  <textarea
+                  <textarea aria-label="Meta Description"
                     rows={3}
                     value={form.description}
                     onChange={(e) => update('description', e.target.value)}
@@ -266,7 +266,7 @@ export function MetaTagGeneratorTool() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Keywords (comma-separated)</label>
-                    <input
+                    <input aria-label="Keywords (comma-separated)"
                       type="text"
                       value={form.keywords}
                       onChange={(e) => update('keywords', e.target.value)}
@@ -276,7 +276,7 @@ export function MetaTagGeneratorTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Author Name</label>
-                    <input
+                    <input aria-label="Author Name"
                       type="text"
                       value={form.author}
                       onChange={(e) => update('author', e.target.value)}
@@ -290,7 +290,7 @@ export function MetaTagGeneratorTool() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Canonical URL</label>
-                    <input
+                    <input aria-label="Canonical URL"
                       type="url"
                       value={form.url}
                       onChange={(e) => update('url', e.target.value)}
@@ -300,7 +300,7 @@ export function MetaTagGeneratorTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Robots Directive</label>
-                    <select
+                    <select aria-label="Robots Directive"
                       value={form.robots}
                       onChange={(e) => update('robots', e.target.value)}
                       className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all"
@@ -326,7 +326,7 @@ export function MetaTagGeneratorTool() {
                 {/* OG Image URL */}
                 <div>
                   <label className="text-xs font-semibold text-slate-700 block mb-1">OG Image URL (1200x630 recommended)</label>
-                  <input
+                  <input aria-label="OG Image URL (1200x630 recommended)"
                     type="url"
                     value={form.image}
                     onChange={(e) => update('image', e.target.value)}
@@ -338,7 +338,7 @@ export function MetaTagGeneratorTool() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Site Name</label>
-                    <input
+                    <input aria-label="Site Name"
                       type="text"
                       value={form.siteName}
                       onChange={(e) => update('siteName', e.target.value)}
@@ -348,7 +348,7 @@ export function MetaTagGeneratorTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Page Type</label>
-                    <select
+                    <select aria-label="Page Type"
                       value={form.type}
                       onChange={(e) => update('type', e.target.value)}
                       className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all"
@@ -364,7 +364,7 @@ export function MetaTagGeneratorTool() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Twitter Card Style</label>
-                    <select
+                    <select aria-label="Twitter Card Style"
                       value={form.twitterCard}
                       onChange={(e) => update('twitterCard', e.target.value)}
                       className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all"
@@ -375,7 +375,7 @@ export function MetaTagGeneratorTool() {
                   </div>
                   <div>
                     <label className="text-xs font-semibold text-slate-700 block mb-1">Twitter Creator / Handle</label>
-                    <input
+                    <input aria-label="Twitter Creator / Handle"
                       type="text"
                       value={form.twitterHandle}
                       onChange={(e) => update('twitterHandle', e.target.value)}

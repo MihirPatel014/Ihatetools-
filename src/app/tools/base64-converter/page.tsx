@@ -5,15 +5,6 @@ export const metadata: Metadata = {
   title: 'Free Online Base64 Encoder / Decoder | ihatetools',
   description:
     'Fast, secure, and free online Base64 encoder and decoder. Convert text, UTF-8 strings, and files to and from Base64 with URL-safe RFC 4648 support. 100% browser execution.',
-  keywords: [
-    'base64 encoder',
-    'base64 decoder',
-    'base64 convert',
-    'url safe base64',
-    'base64 image encoder',
-    'free developer tools',
-    'string to base64',
-  ],
   alternates: {
     canonical: 'https://ihatetools.online/tools/base64-converter',
   },
