@@ -1,8 +1,8 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { RegexTesterTool } from '@/components/tools/RegexTesterTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online Regex Tester & Debugger | ToolKit',
+  title: 'Free Online Regex Tester & Debugger | ihatetools',
   description:
     'Test, debug, and validate regular expressions with real-time match highlighting, capturing group extraction, and regex presets. 100% browser-native execution.',
   keywords: [
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'free developer tools',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/regex-tester',
+    canonical: 'https://ihatetools.online/tools/regex-tester',
   },
 };
 
@@ -24,11 +24,11 @@ export default function RegexTesterPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/regex-tester',
+        '@id': 'https://ihatetools.online/tools/regex-tester',
         name: 'Regex Tester & Debugger',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/regex-tester',
+        url: 'https://ihatetools.online/tools/regex-tester',
         description: 'Test and debug regular expressions with instant real-time matches.',
         offers: {
           '@type': 'Offer',
@@ -39,9 +39,9 @@ export default function RegexTesterPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Regex Tester', item: 'https://toolkit.tools/tools/regex-tester' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Regex Tester', item: 'https://ihatetools.online/tools/regex-tester' },
         ],
       },
     ],

@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { ContactFormGeneratorTool } from '@/components/tools/ContactFormGeneratorTool';
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     'embed contact form html',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/contact-form-generator',
+    canonical: 'https://ihatetools.online/tools/contact-form-generator',
   },
 };
 
@@ -23,11 +23,11 @@ export default function ContactFormGeneratorPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/contact-form-generator',
+        '@id': 'https://ihatetools.online/tools/contact-form-generator',
         name: 'Contact Form Generator Online',
         applicationCategory: 'UtilityApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/contact-form-generator',
+        url: 'https://ihatetools.online/tools/contact-form-generator',
         description: 'Build custom responsive HTML contact forms with custom validation and styling.',
         offers: {
           '@type': 'Offer',
@@ -38,10 +38,10 @@ export default function ContactFormGeneratorPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://toolkit.tools/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'Contact Form Generator', item: 'https://toolkit.tools/tools/contact-form-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'Contact Form Generator', item: 'https://ihatetools.online/tools/contact-form-generator' },
         ],
       },
     ],

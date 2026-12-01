@@ -5,7 +5,7 @@ import { BLOG_POSTS } from '@/data/blog';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Guides, Tutorials & Technical Articles | ToolKit Blog',
+  title: 'Guides, Tutorials & Technical Articles | ihatetools Blog',
   description:
     'Comprehensive guides and developer tutorials on JSON formatting, password security, QR code best practices, Base64 conversion, SEO meta tags, and online utility tips.',
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/blog`,
   },
   openGraph: {
-    title: 'Guides, Tutorials & Articles | ToolKit Blog',
+    title: 'Guides, Tutorials & Articles | ihatetools Blog',
     description: 'Learn how to use free developer tools, format data, enhance security, and automate workflows.',
     url: `${SITE_CONFIG.url}/blog`,
     siteName: SITE_CONFIG.name,

@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { QrCodeTool } from '@/components/tools/QrCodeTool';
 
 export const metadata: Metadata = {
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     'no watermark qr code',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/qr-code',
+    canonical: 'https://ihatetools.online/tools/qr-code',
   },
   openGraph: {
-    title: 'Free QR Code Generator Online | Custom QR Code Maker | ToolKit',
+    title: 'Free QR Code Generator Online | Custom QR Code Maker | ihatetools',
     description:
       'Create high-resolution custom QR codes for URLs, WiFi, contacts, WhatsApp, and UPI payments. Download in PNG or SVG for free.',
-    url: 'https://toolkit.tools/tools/qr-code',
-    siteName: 'ToolKit',
+    url: 'https://ihatetools.online/tools/qr-code',
+    siteName: 'ihatetools',
     type: 'website',
   },
 };
@@ -37,11 +37,11 @@ export default function QrCodePage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/qr-code',
+        '@id': 'https://ihatetools.online/tools/qr-code',
         name: 'Free QR Code Generator Online',
         applicationCategory: 'UtilityApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/qr-code',
+        url: 'https://ihatetools.online/tools/qr-code',
         description:
           'Create custom QR codes for URLs, WiFi passwords, vCards, WhatsApp chat, and UPI payments with custom colors, size, error correction, and vector SVG/PNG download.',
         offers: {
@@ -78,10 +78,10 @@ export default function QrCodePage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://toolkit.tools/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'QR Code Generator', item: 'https://toolkit.tools/tools/qr-code' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'QR Code Generator', item: 'https://ihatetools.online/tools/qr-code' },
         ],
       },
     ],

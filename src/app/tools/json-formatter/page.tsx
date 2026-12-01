@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/json-formatter`,
   },
   openGraph: {
-    title: 'Free Online JSON Formatter & Validator | ToolKit',
+    title: 'Free Online JSON Formatter & Validator | ihatetools',
     description:
       'Beautify, validate, minify, and automatically repair JSON payloads with zero latency and complete client privacy.',
     url: `${SITE_CONFIG.url}/tools/json-formatter`,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free Online JSON Formatter & Validator | ToolKit',
+    title: 'Free Online JSON Formatter & Validator | ihatetools',
     description:
       'Format, validate, beautify, and repair JSON online. 100% client-side privacy.',
   },

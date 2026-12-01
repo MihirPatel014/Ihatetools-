@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -21,7 +21,7 @@ export function TextToSpeechTool() {
   const { trigger } = useWebHaptics();
 
   const [text, setText] = useState<string>(
-    'Hello! Welcome to ToolKit agency. We engineer state-of-the-art web applications, seamless automations, and high-performance digital tools.'
+    'Hello! Welcome to ihatetools. We build fast, private, browser-native online utilities and productivity tools for everyone.'
   );
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoice, setSelectedVoice] = useState<string>('');

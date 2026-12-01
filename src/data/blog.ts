@@ -22,7 +22,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Developer Tools',
     categoryColor: '#0EA5E9',
     tags: ['json', 'developer tools', 'json formatter', 'json validator', 'web development'],
-    author: 'ToolKit Team',
+    author: 'ihatetools Team',
     content: `
 <h2>What Is JSON?</h2>
 <p>JSON (JavaScript Object Notation) is the universal data-interchange format for APIs, config files, and web services. A properly formatted JSON payload is easier to read, debug, and maintain.</p>
@@ -38,7 +38,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <li><strong>Unclosed brackets</strong> — A missing <code>]</code> or <code>}</code> somewhere in a nested structure.</li>
 </ul>
 
-<h2>How to Use the ToolKit JSON Formatter</h2>
+<h2>How to Use the ihatetools JSON Formatter</h2>
 <ol>
   <li>Open the <a href="/tools/json-formatter">JSON Formatter tool</a>.</li>
   <li>Paste your raw JSON into the input panel.</li>
@@ -60,7 +60,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Utilities',
     categoryColor: '#6366F1',
     tags: ['qr code', 'qr code generator', 'wifi qr', 'whatsapp qr', 'upi qr', 'utilities'],
-    author: 'ToolKit Team',
+    author: 'ihatetools Team',
     content: `
 <h2>What Is a QR Code?</h2>
 <p>A QR (Quick Response) code is a 2D barcode that smartphones can scan to instantly open a URL, connect to WiFi, add a contact, or initiate a payment.</p>
@@ -74,7 +74,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <li><strong>UPI Payment</strong> — Accept payments via any UPI-enabled app.</li>
 </ul>
 
-<h2>How to Use the ToolKit QR Code Generator</h2>
+<h2>How to Use the ihatetools QR Code Generator</h2>
 <ol>
   <li>Visit the <a href="/tools/qr-code">QR Code Generator</a>.</li>
   <li>Choose your QR type (URL, WiFi, WhatsApp, etc.).</li>
@@ -97,7 +97,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Utilities',
     categoryColor: '#6366F1',
     tags: ['password generator', 'security', 'cybersecurity', 'password manager', 'utilities'],
-    author: 'ToolKit Team',
+    author: 'ihatetools Team',
     content: `
 <h2>What Makes a Password Secure?</h2>
 <p>Password strength is measured in <strong>entropy bits</strong> — the logarithmic measure of unpredictability. A 16-character random password with uppercase, lowercase, numbers, and symbols has ~100 bits of entropy, making brute-force attacks practically impossible.</p>
@@ -113,7 +113,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <li>Enable 2FA wherever available.</li>
 </ul>
 
-<h2>Using the ToolKit Password Generator</h2>
+<h2>Using the ihatetools Password Generator</h2>
 <ol>
   <li>Open <a href="/tools/password-generator">Password Generator</a>.</li>
   <li>Set your preferred length (16–32 chars recommended).</li>
@@ -133,7 +133,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Developer Tools',
     categoryColor: '#0EA5E9',
     tags: ['base64', 'encoding', 'decoding', 'developer tools', 'api'],
-    author: 'ToolKit Team',
+    author: 'ihatetools Team',
     content: `
 <h2>What Is Base64?</h2>
 <p>Base64 is a binary-to-text encoding scheme that converts binary data (bytes) into a string of 64 ASCII characters (A-Z, a-z, 0-9, +, /). It lets you safely transmit binary data over channels designed for text.</p>
@@ -150,7 +150,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <h2>Base64 vs Base64URL</h2>
 <p>Standard Base64 uses <code>+</code> and <code>/</code> which break in URLs. Base64URL replaces them with <code>-</code> and <code>_</code> respectively and omits padding <code>=</code>. JWTs use Base64URL.</p>
 
-<h2>Using the ToolKit Base64 Tool</h2>
+<h2>Using the ihatetools Base64 Tool</h2>
 <ol>
   <li>Open <a href="/tools/base64-converter">Base64 Encoder / Decoder</a>.</li>
   <li>Switch between Encode and Decode mode.</li>
@@ -169,7 +169,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'SEO & Web Tools',
     categoryColor: '#EC4899',
     tags: ['seo', 'meta tags', 'open graph', 'twitter card', 'html', 'on-page seo'],
-    author: 'ToolKit Team',
+    author: 'ihatetools Team',
     content: `
 <h2>Why Meta Tags Matter</h2>
 <p>Meta tags are HTML elements in your page's <code>&lt;head&gt;</code> that tell search engines and social platforms what your page is about. They directly affect click-through rates in Google results and the preview cards shown when you share a link on Twitter, LinkedIn, or WhatsApp.</p>
@@ -210,7 +210,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: 'Text & Formatting',
     categoryColor: '#10B981',
     tags: ['word counter', 'content marketing', 'seo', 'writing', 'reading time'],
-    author: 'ToolKit Team',
+    author: 'ihatetools Team',
     content: `
 <h2>Does Word Count Still Affect SEO?</h2>
 <p>Content length is not a direct Google ranking factor, but comprehensive content covering a topic deeply tends to earn more backlinks, lower bounce rates, and higher time-on-page — all positive SEO signals. Studies consistently show long-form content (1,500–2,500 words) tends to rank better for competitive informational queries.</p>
@@ -219,9 +219,9 @@ export const BLOG_POSTS: BlogPost[] = [
 <p>The average reader reads about 200–250 words per minute. A 1,000-word article takes ~4 minutes to read. Displaying estimated reading time increases content consumption by signaling to the reader how much time to budget.</p>
 
 <h2>Keyword Density</h2>
-<p>Keep primary keyword density between 0.5%–2%. Over-optimization (keyword stuffing) still triggers Google penalties. The ToolKit word counter shows density per keyword so you can stay in the sweet spot.</p>
+<p>Keep primary keyword density between 0.5%–2%. Over-optimization (keyword stuffing) still triggers Google penalties. The ihatetools word counter shows density per keyword so you can stay in the sweet spot.</p>
 
-<h2>Using the ToolKit Word Counter</h2>
+<h2>Using the ihatetools Word Counter</h2>
 <ol>
   <li>Open <a href="/tools/word-counter">Word & Character Counter</a>.</li>
   <li>Paste or type your text.</li>

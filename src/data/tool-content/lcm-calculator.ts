@@ -9,7 +9,7 @@ export const LCM_CALCULATOR_CONTENT: ToolEducationalContent = {
     lastUpdated: '2026-10-30',
     version: '1.0.0',
     author: {
-      name: 'ToolKit Editorial & Mathematical Research Team',
+      name: 'ihatetools Editorial & Mathematical Research Team',
       role: 'Mathematical Computing & Applied Algorithms',
     },
     reviewedBy: {

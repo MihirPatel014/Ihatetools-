@@ -3,7 +3,7 @@ import { MetaTagGeneratorTool } from '@/components/tools/MetaTagGeneratorTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Meta Tag Generator | SEO, OpenGraph & Twitter Card Tags | ToolKit',
+  title: 'Free Meta Tag Generator | SEO, OpenGraph & Twitter Card Tags | ihatetools',
   description:
     'Generate complete HTML meta tags for SEO, Open Graph, and Twitter Cards instantly. Preview your Google search snippet and copy ready-to-paste tags.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/meta-tag-generator`,
   },
   openGraph: {
-    title: 'Free Meta Tag Generator | SEO, OpenGraph & Twitter Card Tags | ToolKit',
+    title: 'Free Meta Tag Generator | SEO, OpenGraph & Twitter Card Tags | ihatetools',
     description:
       'Generate complete HTML meta tags for SEO, Open Graph, and Twitter Cards instantly. Preview your Google search snippet and copy ready-to-paste tags.',
     url: `${SITE_CONFIG.url}/tools/meta-tag-generator`,

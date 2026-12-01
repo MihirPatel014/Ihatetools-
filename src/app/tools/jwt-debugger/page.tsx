@@ -1,8 +1,8 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { JwtDebuggerTool } from '@/components/tools/JwtDebuggerTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online JWT Token Debugger & Decoder | ToolKit',
+  title: 'Free Online JWT Token Debugger & Decoder | ihatetools',
   description:
     'Decode, verify, and inspect JSON Web Tokens (JWT) headers and payloads without exposing secret keys. 100% client-side privacy, token expiration checker, and claims inspector.',
   keywords: [
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'jwt expiration checker',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/jwt-debugger',
+    canonical: 'https://ihatetools.online/tools/jwt-debugger',
   },
 };
 
@@ -25,11 +25,11 @@ export default function JwtDebuggerPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/jwt-debugger',
+        '@id': 'https://ihatetools.online/tools/jwt-debugger',
         name: 'JWT Token Debugger',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/jwt-debugger',
+        url: 'https://ihatetools.online/tools/jwt-debugger',
         description: 'Decode and inspect JSON Web Tokens in real time with client-side security.',
         offers: {
           '@type': 'Offer',
@@ -40,9 +40,9 @@ export default function JwtDebuggerPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'JWT Debugger', item: 'https://toolkit.tools/tools/jwt-debugger' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'JWT Debugger', item: 'https://ihatetools.online/tools/jwt-debugger' },
         ],
       },
     ],

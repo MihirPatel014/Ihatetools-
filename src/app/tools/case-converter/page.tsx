@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { CaseConverterTool } from '@/components/tools/CaseConverterTool';
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'uppercase to lowercase',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/case-converter',
+    canonical: 'https://ihatetools.online/tools/case-converter',
   },
 };
 
@@ -25,11 +25,11 @@ export default function CaseConverterPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/case-converter',
+        '@id': 'https://ihatetools.online/tools/case-converter',
         name: 'Case Converter & Text Transformer',
         applicationCategory: 'TextEditor',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/case-converter',
+        url: 'https://ihatetools.online/tools/case-converter',
         description: 'Transform text case to camelCase, snake_case, uppercase and Title Case.',
         offers: {
           '@type': 'Offer',
@@ -40,9 +40,9 @@ export default function CaseConverterPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Case Converter', item: 'https://toolkit.tools/tools/case-converter' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Case Converter', item: 'https://ihatetools.online/tools/case-converter' },
         ],
       },
     ],

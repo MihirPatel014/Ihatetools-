@@ -3,7 +3,7 @@ import { MergePdfTool } from '@/components/tools/MergePdfTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Merger | Combine PDF Files Online | ToolKit',
+  title: 'Free PDF Merger | Combine PDF Files Online | ihatetools',
   description:
     'Merge multiple PDF files into one document online for free. Drag, drop, reorder, and combine PDFs instantly in your browser.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/merge-pdf`,
   },
   openGraph: {
-    title: 'Free PDF Merger | Combine PDF Files Online | ToolKit',
+    title: 'Free PDF Merger | Combine PDF Files Online | ihatetools',
     description:
       'Merge multiple PDF files into one document online for free. Drag, drop, reorder, and combine PDFs instantly in your browser.',
     url: `${SITE_CONFIG.url}/tools/merge-pdf`,

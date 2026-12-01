@@ -159,7 +159,7 @@ export function LcmCalculatorTool() {
 Calculation Method (Prime Factorization):
 ${calculation.factorizations.map((f) => `${f.number} = ${f.display}`).join('\n')}
 LCM Formula: ${calculation.primeFormula} = ${calculation.lcm}
-Computed with ToolKit Free Online Tools`;
+Computed with ihatetools Free Online Tools`;
 
     navigator.clipboard.writeText(text);
     setCopied(true);

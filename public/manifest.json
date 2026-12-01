@@ -1,6 +1,6 @@
 {
-  "name": "ToolKit — Free Online Tools",
-  "short_name": "ToolKit",
+  "name": "ihatetools — Free Online Tools",
+  "short_name": "ihatetools",
   "description": "Free, private, and instant online tools for developers, marketers, and business owners. No signup. No data leaks.",
   "start_url": "/",
   "display": "standalone",
@@ -16,6 +16,16 @@
     {
       "src": "/apple-touch-icon.png",
       "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ],

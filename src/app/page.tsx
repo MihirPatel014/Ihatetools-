@@ -325,7 +325,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ─── Why ToolKit ──────────────────────────────────────── */}
+      {/* ─── Why ihatetools ─────────────────────────────── */}
       <section className="py-16 bg-[#F8FAFC] border-t border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-10">

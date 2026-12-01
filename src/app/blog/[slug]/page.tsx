@@ -22,14 +22,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!post) {
     return {
-      title: 'Article Not Found | ToolKit',
+      title: 'Article Not Found | ihatetools',
     };
   }
 
   const articleUrl = `${SITE_CONFIG.url}/blog/${post.slug}`;
 
   return {
-    title: `${post.title} | ToolKit Guides`,
+    title: `${post.title} | ihatetools Guides`,
     description: post.description,
     keywords: post.tags,
     authors: [{ name: post.author }],

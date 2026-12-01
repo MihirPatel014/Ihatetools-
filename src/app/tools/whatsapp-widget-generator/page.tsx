@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { WhatsAppWidgetTool } from '@/components/tools/WhatsAppWidgetTool';
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'free whatsapp button html',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/whatsapp-widget-generator',
+    canonical: 'https://ihatetools.online/tools/whatsapp-widget-generator',
   },
 };
 
@@ -24,11 +24,11 @@ export default function WhatsAppWidgetPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/whatsapp-widget-generator',
+        '@id': 'https://ihatetools.online/tools/whatsapp-widget-generator',
         name: 'WhatsApp Floating Widget Generator',
         applicationCategory: 'UtilityApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/whatsapp-widget-generator',
+        url: 'https://ihatetools.online/tools/whatsapp-widget-generator',
         description: 'Generate lightweight floating WhatsApp chat buttons for websites with custom branding.',
         offers: {
           '@type': 'Offer',
@@ -39,10 +39,10 @@ export default function WhatsAppWidgetPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://toolkit.tools/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'WhatsApp Widget', item: 'https://toolkit.tools/tools/whatsapp-widget-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'WhatsApp Widget', item: 'https://ihatetools.online/tools/whatsapp-widget-generator' },
         ],
       },
     ],

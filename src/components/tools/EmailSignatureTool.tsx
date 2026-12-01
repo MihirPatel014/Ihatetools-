@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -27,17 +27,17 @@ export function EmailSignatureTool() {
   // Signature Data
   const [fullName, setFullName] = useState<string>('Mihir Patel');
   const [jobTitle, setJobTitle] = useState<string>('Full-Stack Engineer & Automation Architect');
-  const [company, setCompany] = useState<string>('ToolKit Agency');
-  const [email, setEmail] = useState<string>('mihir@mihirbuilds.com');
+  const [company, setCompany] = useState<string>('ihatetools');
+  const [email, setEmail] = useState<string>('hello@ihatetools.online');
   const [phone, setPhone] = useState<string>('+91 98765 43210');
-  const [website, setWebsite] = useState<string>('https://mihirbuilds.com');
+  const [website, setWebsite] = useState<string>('https://ihatetools.online');
   const [avatarUrl, setAvatarUrl] = useState<string>('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80');
   const [accentColor, setAccentColor] = useState<string>('#2563EB');
 
   // Social Links
   const [linkedin, setLinkedin] = useState<string>('https://linkedin.com/in/mihirpatel');
-  const [github, setGithub] = useState<string>('https://github.com/mihirpatel');
-  const [twitter, setTwitter] = useState<string>('https://x.com/mihirbuilds');
+  const [github, setGithub] = useState<string>('https://github.com/MihirPatel014');
+  const [twitter, setTwitter] = useState<string>('https://x.com/ihatetools');
 
   const [copiedHtml, setCopiedHtml] = useState<boolean>(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);

@@ -44,11 +44,11 @@ export function SchemaGeneratorTool() {
   // FAQ Schema State
   const [faqs, setFaqs] = useState<FaqItem[]>([
     {
-      question: 'Is ToolKit completely free to use?',
-      answer: 'Yes, every tool on ToolKit is 100% free with unlimited usage and zero signup required.',
+      question: 'Is ihatetools completely free to use?',
+      answer: 'Yes, every tool on ihatetools is 100% free with unlimited usage and zero signup required.',
     },
     {
-      question: 'Does ToolKit store or upload my files?',
+      question: 'Does ihatetools store or upload my files?',
       answer: 'No. All processing occurs locally inside your web browser. Nothing is ever sent to any remote server.',
     },
   ]);
@@ -58,38 +58,38 @@ export function SchemaGeneratorTool() {
     headline: '10 Essential Developer Tools to Boost Productivity in 2026',
     description: 'A comprehensive guide to modern browser-native utilities and formatting tools.',
     author: 'Alex River',
-    publisher: 'ToolKit Media',
+    publisher: 'ihatetools Media',
     datePublished: '2026-10-15',
-    url: 'https://toolkit.tools/blog/developer-productivity',
-    image: 'https://toolkit.tools/og-image.png',
+    url: 'https://ihatetools.online/blog/developer-productivity',
+    image: 'https://ihatetools.online/og-image.png',
   });
 
   // Organization Schema State
   const [org, setOrg] = useState({
-    name: 'ToolKit Digital Technologies',
-    url: 'https://toolkit.tools',
-    logo: 'https://toolkit.tools/logo.png',
+    name: 'ihatetools',
+    url: 'https://ihatetools.online',
+    logo: 'https://ihatetools.online/logo.png',
     description: 'Provider of private, browser-based online tools and utilities.',
-    email: 'contact@toolkit.tools',
-    sameAs: 'https://twitter.com/toolkittools\nhttps://github.com/toolkit',
+    email: 'contact@ihatetools.online',
+    sameAs: 'https://twitter.com/ihatetools\nhttps://github.com/MihirPatel014/Ihatetools-',
   });
 
   // SoftwareApplication Schema State
   const [software, setSoftware] = useState({
-    name: 'ToolKit Web Utilities',
+    name: 'ihatetools Web Utilities',
     operatingSystem: 'All Modern Web Browsers',
     applicationCategory: 'UtilitiesApplication',
     price: '0',
     currency: 'USD',
     description: 'Comprehensive suite of free developer and marketer web utilities.',
-    url: 'https://toolkit.tools',
+    url: 'https://ihatetools.online',
   });
 
   // Breadcrumb Schema State
   const [breadcrumbs, setBreadcrumbs] = useState<BreadcrumbStep[]>([
-    { name: 'Home', url: 'https://toolkit.tools' },
-    { name: 'Developer Tools', url: 'https://toolkit.tools/tools?category=developer-tools' },
-    { name: 'JSON Formatter', url: 'https://toolkit.tools/tools/json-formatter' },
+    { name: 'Home', url: 'https://ihatetools.online' },
+    { name: 'Developer Tools', url: 'https://ihatetools.online/tools?category=developer-tools' },
+    { name: 'JSON Formatter', url: 'https://ihatetools.online/tools/json-formatter' },
   ]);
 
   // FAQ handlers
@@ -369,7 +369,7 @@ export function SchemaGeneratorTool() {
                           type="text"
                           value={item.question}
                           onChange={(e) => updateFaq(idx, 'question', e.target.value)}
-                          placeholder="e.g. Is ToolKit free to use?"
+                          placeholder="e.g. Is ihatetools free to use?"
                           className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all font-medium"
                         />
                         <textarea

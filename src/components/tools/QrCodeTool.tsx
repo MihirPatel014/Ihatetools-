@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
@@ -38,33 +38,33 @@ export function QrCodeTool() {
   const [activeTab, setActiveTab] = useState<QrTab>('url');
 
   // Fields for various QR types
-  const [urlInput, setUrlInput] = useState<string>('https://mihirbuilds.com');
-  const [textInput, setTextInput] = useState<string>('Welcome to ToolKit! Fast, secure and premium web solutions.');
+  const [urlInput, setUrlInput] = useState<string>('https://ihatetools.online');
+  const [textInput, setTextInput] = useState<string>('Welcome to ihatetools! Fast, secure and private online tools.');
   
   // WiFi fields
-  const [wifiSsid, setWifiSsid] = useState<string>('ToolKit_WiFi');
+  const [wifiSsid, setWifiSsid] = useState<string>('Ihatetools_WiFi');
   const [wifiPassword, setWifiPassword] = useState<string>('SecurePass2026!');
   const [wifiEncryption, setWifiEncryption] = useState<'WPA' | 'WEP' | 'nopass'>('WPA');
   const [wifiHidden, setWifiHidden] = useState<boolean>(false);
 
   // vCard fields
   const [vcardName, setVcardName] = useState<string>('Mihir Patel');
-  const [vcardOrg, setVcardOrg] = useState<string>('ToolKit Agency');
+  const [vcardOrg, setVcardOrg] = useState<string>('ihatetools');
   const [vcardPhone, setVcardPhone] = useState<string>('+91 98765 43210');
-  const [vcardEmail, setVcardEmail] = useState<string>('hello@mihirbuilds.com');
-  const [vcardUrl, setVcardUrl] = useState<string>('https://mihirbuilds.com');
+  const [vcardEmail, setVcardEmail] = useState<string>('hello@ihatetools.online');
+  const [vcardUrl, setVcardUrl] = useState<string>('https://ihatetools.online');
 
   // Email fields
-  const [emailTo, setEmailTo] = useState<string>('contact@mihirbuilds.com');
+  const [emailTo, setEmailTo] = useState<string>('contact@ihatetools.online');
   const [emailSubject, setEmailSubject] = useState<string>('Project Inquiry');
-  const [emailBody, setEmailBody] = useState<string>('Hi Mihir, I would like to build a project with you.');
+  const [emailBody, setEmailBody] = useState<string>('Hi there, I would like to get in touch.');
 
   // Phone
   const [phoneNumber, setPhoneNumber] = useState<string>('+919876543210');
 
   // WhatsApp
   const [waPhone, setWaPhone] = useState<string>('919876543210');
-  const [waMessage, setWaMessage] = useState<string>('Hello! I came across ToolKit tools.');
+  const [waMessage, setWaMessage] = useState<string>('Hello! I came across ihatetools tools.');
 
   // UPI Payment
   const [upiId, setUpiId] = useState<string>('mihirpatel@okaxis');

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 import { useWebHaptics } from 'web-haptics/react';
 
-const SAMPLE_TEXT = `ToolKit creates cutting-edge workflow automations, intelligent WhatsApp bots, and developer utilities designed to streamline business operations and save thousands of hours every month. Our solutions empower modern teams to work smarter and faster with zero technical overhead.`;
+const SAMPLE_TEXT = `ihatetools creates fast, private, browser-native developer utilities, PDF tools, and SEO generators designed to streamline daily workflows and save hours every week. Our free online tools empower modern teams to work smarter and faster with zero signup.`;
 
 export function WordCounterTool() {
   const { trigger } = useWebHaptics();

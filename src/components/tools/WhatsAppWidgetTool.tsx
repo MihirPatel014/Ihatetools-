@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -24,7 +24,7 @@ export function WhatsAppWidgetTool() {
 
   // Widget settings
   const [phoneNumber, setPhoneNumber] = useState<string>('919876543210');
-  const [businessName, setBusinessName] = useState<string>('ToolKit Support');
+  const [businessName, setBusinessName] = useState<string>('ihatetools Support');
   const [headerTitle, setHeaderTitle] = useState<string>('Chat with us on WhatsApp');
   const [welcomeMessage, setWelcomeMessage] = useState<string>(
     'Hi there! 👋 How can we help you with your next web project?'
@@ -46,7 +46,7 @@ export function WhatsAppWidgetTool() {
   const waDirectUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(prefilledMessage)}`;
 
   // Generate HTML/CSS embed snippet
-  const embedCode = `<!-- Floating WhatsApp Widget by ToolKit -->
+  const embedCode = `<!-- Floating WhatsApp Widget by ihatetools -->
 <div id="mb-whatsapp-widget" style="position: fixed; bottom: 24px; ${position}: 24px; z-index: 99999; font-family: system-ui, -apple-system, sans-serif;">
   <!-- Trigger Button -->
   <a href="${waDirectUrl}" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 10px; background-color: ${themeColor}; color: #ffffff; text-decoration: none; padding: 12px 18px; border-radius: 50px; box-shadow: 0 4px 14px rgba(0,0,0,0.2); font-size: 14px; font-weight: 600; transition: transform 0.2s ease;">

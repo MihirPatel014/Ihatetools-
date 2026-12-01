@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -91,7 +91,7 @@ export function CaseConverterTool() {
   const faqs = [
     {
       q: 'What is the difference between Title Case and Sentence case?',
-      a: 'Title Case capitalizes the first letter of every word (e.g. "Hello World From ToolKit"), while Sentence case only capitalizes the first letter of each sentence following periods or punctuation.',
+      a: 'Title Case capitalizes the first letter of every word (e.g. "Hello World From ihatetools"), while Sentence case only capitalizes the first letter of each sentence following periods or punctuation.',
     },
     {
       q: 'When should you use camelCase vs snake_case vs kebab-case?',

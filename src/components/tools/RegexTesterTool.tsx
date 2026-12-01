@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
@@ -17,9 +17,9 @@ import {
 import { useWebHaptics } from 'web-haptics/react';
 
 const PRESETS = [
-  { name: 'Email Address', pattern: '^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$', text: 'contact@mihirbuilds.com\ninvalid_email@\ntest.user@domain.co.uk' },
+  { name: 'Email Address', pattern: '^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$', text: 'contact@ihatetools.online\ninvalid_email@\ntest.user@domain.co.uk' },
   { name: 'Phone (International)', pattern: '^\\+?[1-9]\\d{1,14}$', text: '+14155552671\n+919876543210\n123' },
-  { name: 'URL / Domain', pattern: 'https?:\\/\\/(www\\.)?[-a-zA-Z0-9@:%._\\+~#=]{1,256}\\.[a-zA-Z0-9()]{1,6}\\b([-a-zA-Z0-9()@:%_\\+.~#?&//=]*)', text: 'https://toolkit.tools/tools\nhttp://sub.domain.org/path?id=123' },
+  { name: 'URL / Domain', pattern: 'https?:\\/\\/(www\\.)?[-a-zA-Z0-9@:%._\\+~#=]{1,256}\\.[a-zA-Z0-9()]{1,6}\\b([-a-zA-Z0-9()@:%_\\+.~#?&//=]*)', text: 'https://ihatetools.online/tools\nhttp://sub.domain.org/path?id=123' },
   { name: 'IPv4 Address', pattern: '^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$', text: '192.168.1.1\n255.255.255.0\n999.1.1.1' },
 ];
 
@@ -33,7 +33,7 @@ export function RegexTesterTool() {
     s: false,
   });
   const [testText, setTestText] = useState<string>(
-    'Reach us at support@mihirbuilds.com or sales@example.org for questions!'
+    'Reach us at support@ihatetools.online or sales@example.org for questions!'
   );
   const [copied, setCopied] = useState<boolean>(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);

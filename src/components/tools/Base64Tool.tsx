@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
@@ -27,7 +27,7 @@ import { useWebHaptics } from 'web-haptics/react';
 export function Base64Tool() {
   const { trigger } = useWebHaptics();
   const [mode, setMode] = useState<'encode' | 'decode'>('encode');
-  const [inputData, setInputData] = useState<string>('Hello from ToolKit! 🚀');
+  const [inputData, setInputData] = useState<string>('Hello from ihatetools! 🚀');
   const [outputData, setOutputData] = useState<string>('');
   const [urlSafe, setUrlSafe] = useState<boolean>(false);
   const [copied, setCopied] = useState<boolean>(false);

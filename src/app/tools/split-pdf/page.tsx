@@ -3,7 +3,7 @@ import { SplitPdfTool } from '@/components/tools/SplitPdfTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Splitter | Extract PDF Pages Online | ToolKit',
+  title: 'Free PDF Splitter | Extract PDF Pages Online | ihatetools',
   description:
     'Split PDF files by page range or extract individual pages online for free. No software needed, works entirely in your browser.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/split-pdf`,
   },
   openGraph: {
-    title: 'Free PDF Splitter | Extract PDF Pages Online | ToolKit',
+    title: 'Free PDF Splitter | Extract PDF Pages Online | ihatetools',
     description:
       'Split PDF files by page range or extract individual pages online for free. No software needed, works entirely in your browser.',
     url: `${SITE_CONFIG.url}/tools/split-pdf`,

@@ -128,7 +128,7 @@ export function SplitPdfTool() {
     },
     {
       q: 'Can I extract every single page into individual files?',
-      a: 'Yes, select the "Extract All Pages" mode and ToolKit will divide your document into single-page files ready for download.',
+      a: 'Yes, select the "Extract All Pages" mode and ihatetools will divide your document into single-page files ready for download.',
     },
     {
       q: 'Is my PDF private when using this tool?',

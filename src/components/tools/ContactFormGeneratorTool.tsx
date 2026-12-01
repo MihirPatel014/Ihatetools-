@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
@@ -90,7 +90,7 @@ export function ContactFormGeneratorTool() {
     const inputBg = isDark ? '#1e293b' : '#f8fafc';
     const inputBorder = isDark ? '#334155' : '#e2e8f0';
 
-    return `<!-- Responsive Contact Form by ToolKit -->
+    return `<!-- Responsive Contact Form by ihatetools -->
 <div class="mb-contact-form-wrapper" style="max-width: 580px; margin: 0 auto; background: ${bg}; padding: 32px; border-radius: 20px; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.08); font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box;">
   <h2 style="margin: 0 0 8px; color: ${textColor}; font-size: 24px; font-weight: 800; letter-spacing: -0.02em;">${formTitle}</h2>
   ${formSubtitle ? `<p style="margin: 0 0 24px; color: ${subColor}; font-size: 14px; line-height: 1.5;">${formSubtitle}</p>` : ''}

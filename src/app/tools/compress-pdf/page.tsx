@@ -3,7 +3,7 @@ import { CompressPdfTool } from '@/components/tools/CompressPdfTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Compressor | Reduce PDF File Size Online | ToolKit',
+  title: 'Free PDF Compressor | Reduce PDF File Size Online | ihatetools',
   description:
     'Compress PDF files online for free. Reduce PDF size while maintaining maximum quality, directly in your browser. No upload to servers needed.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/compress-pdf`,
   },
   openGraph: {
-    title: 'Free PDF Compressor | Reduce PDF File Size Online | ToolKit',
+    title: 'Free PDF Compressor | Reduce PDF File Size Online | ihatetools',
     description:
       'Compress PDF files online for free. Reduce PDF size while maintaining maximum quality, directly in your browser. No upload to servers needed.',
     url: `${SITE_CONFIG.url}/tools/compress-pdf`,

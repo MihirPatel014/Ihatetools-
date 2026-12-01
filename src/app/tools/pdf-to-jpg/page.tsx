@@ -3,7 +3,7 @@ import { PdfToJpgTool } from '@/components/tools/PdfToJpgTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF to JPG Converter | PDF to PNG Online | ToolKit',
+  title: 'Free PDF to JPG Converter | PDF to PNG Online | ihatetools',
   description:
     'Convert PDF pages to high-resolution JPG or PNG images online for free. Adjust quality and DPI, works entirely in your browser.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/pdf-to-jpg`,
   },
   openGraph: {
-    title: 'Free PDF to JPG Converter | PDF to PNG Online | ToolKit',
+    title: 'Free PDF to JPG Converter | PDF to PNG Online | ihatetools',
     description:
       'Convert PDF pages to high-resolution JPG or PNG images online for free. Adjust quality and DPI, works entirely in your browser.',
     url: `${SITE_CONFIG.url}/tools/pdf-to-jpg`,

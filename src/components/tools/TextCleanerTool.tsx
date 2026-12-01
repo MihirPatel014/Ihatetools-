@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
@@ -23,9 +23,9 @@ import {
 } from 'lucide-react';
 import { useWebHaptics } from 'web-haptics/react';
 
-const SAMPLE_TEXT = `<h1>Welcome to <i>ToolKit</i> &amp; Partner&#39;s Portal!</h1>
+const SAMPLE_TEXT = `<h1>Welcome to <i>ihatetools</i> &amp; Partner&#39;s Portal!</h1>
    This   text    contains     irregular    spaces.   
-   Contact us at: support@mihirbuilds.com or visit https://mihirbuilds.com/tools
+   Contact us at: support@ihatetools.online or visit https://ihatetools.online/tools
 
 [b]BBCode Forum Header[/b]
 • “Smart typography quotes” and ‘single quotes’ test.

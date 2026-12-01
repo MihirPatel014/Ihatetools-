@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { WhatsAppLinkGeneratorTool } from '@/components/tools/WhatsAppLinkGeneratorTool';
 import { SITE_CONFIG } from '@/data/tools';
 
-const TITLE       = 'Free WhatsApp Link Generator | Create Click-to-Chat Links | ToolKit';
+const TITLE       = 'Free WhatsApp Link Generator | Create Click-to-Chat Links | ihatetools';
 const DESCRIPTION =
   'Generate direct WhatsApp click-to-chat links instantly. Enter phone number + pre-filled message, get a shareable wa.me link for websites, emails, and social media.';
 const CANONICAL   = `${SITE_CONFIG.url}/tools/whatsapp-link-generator`;

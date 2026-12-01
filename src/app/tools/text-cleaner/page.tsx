@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { TextCleanerTool } from '@/components/tools/TextCleanerTool';
 
 export const metadata: Metadata = {
@@ -21,14 +21,14 @@ export const metadata: Metadata = {
     'free text unformatter',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/text-cleaner',
+    canonical: 'https://ihatetools.online/tools/text-cleaner',
   },
   openGraph: {
     title: 'Clean Text & Text Formatting Online | Free Text Cleaner Tool',
     description:
       'All-in-one client-side text cleaner: remove redundant whitespace, strip HTML/styles, eliminate duplicate lines, format letter cases, and customize find & replace.',
-    url: 'https://toolkit.tools/tools/text-cleaner',
-    siteName: 'ToolKit',
+    url: 'https://ihatetools.online/tools/text-cleaner',
+    siteName: 'ihatetools',
     type: 'website',
   },
 };
@@ -39,11 +39,11 @@ export default function TextCleanerPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/text-cleaner',
+        '@id': 'https://ihatetools.online/tools/text-cleaner',
         name: 'Clean Text & Text Formatting Online',
         applicationCategory: 'TextEditor',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/text-cleaner',
+        url: 'https://ihatetools.online/tools/text-cleaner',
         description:
           'Free online tool to unformat text, strip HTML markup, remove redundant whitespace, delete duplicate lines, convert letter cases, and find-replace.',
         offers: {
@@ -55,7 +55,7 @@ export default function TextCleanerPage() {
       {
         '@type': 'HowTo',
         name: 'How to Clean and Format Text Online',
-        description: 'Step-by-step guide to cleaning raw unformatted text using ToolKit Text Cleaner.',
+        description: 'Step-by-step guide to cleaning raw unformatted text using ihatetools Text Cleaner.',
         step: [
           {
             '@type': 'HowToStep',
@@ -80,10 +80,10 @@ export default function TextCleanerPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Text & Formatting', item: 'https://toolkit.tools/tools?category=text-tools' },
-          { '@type': 'ListItem', position: 4, name: 'Clean Text & Formatting', item: 'https://toolkit.tools/tools/text-cleaner' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Text & Formatting', item: 'https://ihatetools.online/tools?category=text-tools' },
+          { '@type': 'ListItem', position: 4, name: 'Clean Text & Formatting', item: 'https://ihatetools.online/tools/text-cleaner' },
         ],
       },
     ],

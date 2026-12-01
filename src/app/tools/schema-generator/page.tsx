@@ -3,7 +3,7 @@ import { SchemaGeneratorTool } from '@/components/tools/SchemaGeneratorTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Schema JSON-LD Generator | Structured Data Builder | ToolKit',
+  title: 'Free Schema JSON-LD Generator | Structured Data Builder | ihatetools',
   description:
     'Generate Google-compliant JSON-LD structured data for FAQ, Article, Organization, and SoftwareApplication schemas. Boost rich search results instantly.',
   keywords: [
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/schema-generator`,
   },
   openGraph: {
-    title: 'Free Schema JSON-LD Generator | Structured Data Builder | ToolKit',
+    title: 'Free Schema JSON-LD Generator | Structured Data Builder | ihatetools',
     description:
       'Generate Google-compliant JSON-LD structured data for FAQ, Article, Organization, and SoftwareApplication schemas. Boost rich search results instantly.',
     url: `${SITE_CONFIG.url}/tools/schema-generator`,

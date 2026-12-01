@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_CONFIG.url}/tools/lcm-calculator`,
   },
   openGraph: {
-    title: 'Free LCM Calculator (Least Common Multiple) | ToolKit',
+    title: 'Free LCM Calculator (Least Common Multiple) | ihatetools',
     description:
       'Fast, free, and accurate LCM calculator with 4 complete step-by-step mathematical proofs: Prime Factorization, Division Method, Listing Multiples, and GCD Formula.',
     url: `${SITE_CONFIG.url}/tools/lcm-calculator`,

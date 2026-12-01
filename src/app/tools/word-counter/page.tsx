@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { WordCounterTool } from '@/components/tools/WordCounterTool';
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'free text tools',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/word-counter',
+    canonical: 'https://ihatetools.online/tools/word-counter',
   },
 };
 
@@ -24,11 +24,11 @@ export default function WordCounterPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/word-counter',
+        '@id': 'https://ihatetools.online/tools/word-counter',
         name: 'Word & Character Counter',
         applicationCategory: 'TextEditor',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/word-counter',
+        url: 'https://ihatetools.online/tools/word-counter',
         description: 'Real-time word, character, and sentence counter with reading time estimation.',
         offers: {
           '@type': 'Offer',
@@ -39,9 +39,9 @@ export default function WordCounterPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Word Counter', item: 'https://toolkit.tools/tools/word-counter' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Word Counter', item: 'https://ihatetools.online/tools/word-counter' },
         ],
       },
     ],

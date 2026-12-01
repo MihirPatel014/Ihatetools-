@@ -35,17 +35,17 @@ interface MetaState {
 }
 
 const INITIAL_STATE: MetaState = {
-  title: 'ToolKit — Free Online Developer & Marketing Tools',
+  title: 'ihatetools — Free Online Developer & Marketing Tools',
   description: '100% client-side, ultra-fast online utilities for developers, designers, and marketers. No signup, no tracking.',
   keywords: 'online tools, developer utilities, seo generator, qr code generator, formatters',
-  url: 'https://toolkit.tools',
-  image: 'https://toolkit.tools/og-image.png',
-  author: 'ToolKit Team',
+  url: 'https://ihatetools.online',
+  image: 'https://ihatetools.online/og-image.png',
+  author: 'ihatetools Team',
   robots: 'index, follow',
   type: 'website',
   twitterCard: 'summary_large_image',
-  twitterHandle: '@toolkittools',
-  siteName: 'ToolKit',
+  twitterHandle: '@ihatetools',
+  siteName: 'ihatetools',
   themeColor: '#2563EB',
 };
 
@@ -342,7 +342,7 @@ export function MetaTagGeneratorTool() {
                       type="text"
                       value={form.siteName}
                       onChange={(e) => update('siteName', e.target.value)}
-                      placeholder="e.g. ToolKit"
+                      placeholder="e.g. ihatetools"
                       className="w-full px-3.5 py-2 text-sm rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 transition-all"
                     />
                   </div>

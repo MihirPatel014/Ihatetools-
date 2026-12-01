@@ -68,7 +68,7 @@ REQUIRED JSON OUTPUT SCHEMA:
     "status": "draft",
     "lastUpdated": "${new Date().toISOString().split('T')[0]}",
     "version": "1.0.0",
-    "author": { "name": "ToolKit AI & Technical Editorial", "role": "Applied Computational Systems" },
+    "author": { "name": "ihatetools AI & Technical Editorial", "role": "Applied Computational Systems" },
     "readingTimeMinutes": 6
   },
   "intro": {

@@ -1,4 +1,4 @@
-﻿import { Metadata } from 'next';
+import { Metadata } from 'next';
 import { PrivacyPolicyTool } from '@/components/tools/PrivacyPolicyTool';
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     'generate privacy policy online',
   ],
   alternates: {
-    canonical: 'https://toolkit.tools/tools/privacy-policy-generator',
+    canonical: 'https://ihatetools.online/tools/privacy-policy-generator',
   },
 };
 
@@ -24,11 +24,11 @@ export default function PrivacyPolicyPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://toolkit.tools/tools/privacy-policy-generator',
+        '@id': 'https://ihatetools.online/tools/privacy-policy-generator',
         name: 'Privacy Policy Generator Online',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://toolkit.tools/tools/privacy-policy-generator',
+        url: 'https://ihatetools.online/tools/privacy-policy-generator',
         description: 'Generate customized GDPR and CCPA compliant privacy policies for websites and apps.',
         offers: {
           '@type': 'Offer',
@@ -39,10 +39,10 @@ export default function PrivacyPolicyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkit.tools' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://toolkit.tools/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://toolkit.tools/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'Privacy Policy Generator', item: 'https://toolkit.tools/tools/privacy-policy-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'Privacy Policy Generator', item: 'https://ihatetools.online/tools/privacy-policy-generator' },
         ],
       },
     ],

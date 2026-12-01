@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Meta Tag Generator",
+    "description": "Generate SEO meta tags, OpenGraph, and Twitter cards.",
+    "category": "SEO & Web Tools"
+  },
+  {
+    "name": "Schema JSON-LD Builder",
+    "description": "Build structured data JSON-LD schemas for rich search results.",
+    "category": "SEO & Web Tools"
+  },
+  {
+    "name": "JSON Formatter",
+    "description": "Format and beautify JSON data.",
+    "category": "Popular Tools"
+  },
+  {
+    "name": "QR Code Generator",
+    "description": "Generate QR codes.",
+    "category": "Popular Tools"
+  },
+  {
+    "name": "Password Generator",
+    "description": "Generate secure passwords.",
+    "category": "Popular Tools"
+  },
+  {
+    "name": "Base64 Encoder",
+    "description": "Encode text/data to Base64.",
+    "category": "Popular Tools"
+  },
+  {
+    "name": "Word Counter",
+    "description": "Count words and text statistics.",
+    "category": "Popular Tools"
+  },
+  {
+    "name": "UUID Generator",
+    "description": "Generate UUID values.",
+    "category": "Popular Tools"
+  },
+  {
+    "name": "JWT Debugger",
+    "description": "Inspect and debug JWT tokens.",
+    "category": "Popular Tools"
+  }
+]

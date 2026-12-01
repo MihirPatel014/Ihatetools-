@@ -9,7 +9,7 @@ export const JSON_FORMATTER_CONTENT: ToolEducationalContent = {
     lastUpdated: '2026-10-30',
     version: '1.2.0',
     author: {
-      name: 'ToolKit Developer Tooling & API Architecture Group',
+      name: 'ihatetools Developer Tooling & API Architecture Group',
       role: 'Full-Stack Software Engineering',
     },
     reviewedBy: {

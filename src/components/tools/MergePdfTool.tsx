@@ -135,7 +135,7 @@ export function MergePdfTool() {
 
   const faqs = [
     {
-      q: 'How does merging work in ToolKit?',
+      q: 'How does merging work in ihatetools?',
       a: 'You can upload two or more PDF files, drag or click to arrange their order, and click Merge. The resulting single PDF is created directly in your browser memory for immediate download.',
     },
     {

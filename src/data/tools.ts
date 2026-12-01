@@ -26,12 +26,12 @@ export interface ToolItem {
 }
 
 export const SITE_CONFIG = {
-  name: 'ToolKit',
+  name: 'ihatetools',
   tagline: 'Free Online Tools for Everyone',
   description:
-    'ToolKit is your go-to suite of 100% free, private, and instant online tools for developers, marketers, and business owners. No signup. No data leaks. Just tools.',
-  url: 'https://toolkit.tools', // placeholder — update when domain is assigned
-  twitterHandle: '@toolkittools',
+    'ihatetools is your go-to suite of 100% free, private, and instant online tools for developers, marketers, and business owners. No signup. No data leaks. Just tools.',
+  url: 'https://ihatetools.online',
+  twitterHandle: '@ihatetools',
 };
 
 export const TOOL_CATEGORIES: ToolCategory[] = [
@@ -42,7 +42,7 @@ export const TOOL_CATEGORIES: ToolCategory[] = [
     iconName: 'Wrench',
     description: 'QR code generator, password maker, form builders, widgets, and handy digital utilities.',
     color: '#6366F1',
-    count: 8,
+    count: 9,
   },
   {
     id: 'developer-tools',

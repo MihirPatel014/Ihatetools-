@@ -61,9 +61,18 @@ export function Navbar() {
             href="/"
             className="flex items-center gap-2.5 font-bold text-lg text-gray-900 hover:text-blue-600 transition-colors"
           >
-            <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center flex-shrink-0">
-              <Zap size={16} className="text-white" />
-            </div>
+            <svg className="w-8 h-8 flex-shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="nav-iht-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#2563EB" />
+                  <stop offset="100%" stopColor="#1E40AF" />
+                </linearGradient>
+              </defs>
+              <rect width="64" height="64" rx="16" fill="url(#nav-iht-grad)" />
+              <rect x="16" y="26" width="8" height="24" rx="4" fill="#FFFFFF" />
+              <circle cx="20" cy="17" r="4.5" fill="#FBBF24" />
+              <path d="M31 14C31 11.7909 32.7909 10 35 10C37.2091 10 39 11.7909 39 14V28.5C40.5 26.8 42.8 25.8 45.4 25.8C50.4 25.8 54 29.3 54 35.2V46C54 48.2091 52.2091 50 50 50C47.7909 50 46 48.2091 46 46V36C46 33.4 44.5 32 42.4 32C40.3 32 39 33.5 39 36.1V46C39 48.2091 37.2091 50 35 50C32.7909 50 31 48.2091 31 46V14Z" fill="#FFFFFF" />
+            </svg>
             <span className="tracking-tight">{SITE_CONFIG.name}</span>
           </Link>
 
