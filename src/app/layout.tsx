@@ -71,6 +71,11 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   manifest: '/manifest.json',
+  verification: {
+    other: {
+      'msvalidate.01': 'D67CDA13EE2CE70A0910155320A2582C',
+    },
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
