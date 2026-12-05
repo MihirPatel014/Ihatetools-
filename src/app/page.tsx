@@ -10,6 +10,7 @@ import {
   Type,
   Globe,
   MessageSquare,
+  ShoppingBag,
   Wrench,
   Star,
   ChevronRight,
@@ -54,6 +55,7 @@ const categoryIcons: Record<string, React.ElementType> = {
   'pdf-tools': FileText,
   'seo-tools': Globe,
   'whatsapp-tools': MessageSquare,
+  'ecommerce-tools': ShoppingBag,
 };
 
 const featuredTools = TOOLS.filter((t) => t.isFeatured);

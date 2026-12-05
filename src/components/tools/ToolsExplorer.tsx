@@ -41,6 +41,11 @@ import {
   Type,
   Globe,
   FileText,
+  ShoppingBag,
+  Calculator,
+  Tag,
+  Crop,
+  LayoutGrid,
 } from 'lucide-react';
 import { TOOL_CATEGORIES, TOOLS, ToolItem, SITE_CONFIG } from '@/data/tools';
 
@@ -73,6 +78,11 @@ const iconMap: Record<string, React.ElementType> = {
   Type,
   Globe,
   FileText,
+  ShoppingBag,
+  Calculator,
+  Tag,
+  Crop,
+  LayoutGrid,
 };
 
 const categoryIconMap: Record<string, React.ElementType> = {
@@ -82,6 +92,7 @@ const categoryIconMap: Record<string, React.ElementType> = {
   'pdf-tools': FileText,
   'seo-tools': Globe,
   'whatsapp-tools': MessageSquare,
+  'ecommerce-tools': ShoppingBag,
 };
 
 function ToolCard({ tool }: { tool: ToolItem }) {

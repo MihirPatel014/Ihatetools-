@@ -89,6 +89,15 @@ export const TOOL_CATEGORIES: ToolCategory[] = [
     color: '#22C55E',
     count: 1,
   },
+  {
+    id: 'ecommerce-tools',
+    name: 'E-Commerce Tools',
+    slug: 'ecommerce-tools',
+    iconName: 'ShoppingBag',
+    description: 'Profit & GST calculators, Meesho shipping label croppers, QR labelers, and A4 PDF layouts.',
+    color: '#F97316',
+    count: 5,
+  },
 ];
 
 export const TOOLS: ToolItem[] = [
@@ -455,6 +464,82 @@ export const TOOLS: ToolItem[] = [
     isPopular: true,
     badge: 'Popular',
     tags: ['whatsapp', 'link generator', 'click to chat', 'automation', 'chat link'],
+  },
+
+  // E-Commerce Tools
+  {
+    id: 'price-profit-calculator',
+    name: 'Price & Profit Calculator',
+    slug: 'price-profit-calculator',
+    href: '/tools/price-profit-calculator',
+    description:
+      'Calculate real e-commerce profit after returns, RTO, GST 2.0 & ITC. Find your breakeven listing price and maximum sustainable return rate.',
+    shortDescription: 'Real profit after returns, GST, ITC & RTO with breakeven pricing.',
+    categoryId: 'ecommerce-tools',
+    categoryName: 'E-Commerce Tools',
+    iconName: 'Calculator',
+    isPopular: true,
+    isNew: true,
+    isFeatured: true,
+    badge: 'New',
+    tags: ['ecommerce', 'meesho', 'profit calculator', 'gst', 'rto', 'breakeven', 'pricing'],
+  },
+  {
+    id: 'label-crop-sort',
+    name: 'Label Crop & Sort',
+    slug: 'label-crop-sort',
+    href: '/tools/label-crop-sort',
+    description:
+      'Crop tax invoices from Meesho Sub Order Labels PDFs, sort by SKU or courier, merge all shops, and print SKU, size, and quantity in bold.',
+    shortDescription: 'Crop, sort by SKU/courier, and merge Meesho shipping labels.',
+    categoryId: 'ecommerce-tools',
+    categoryName: 'E-Commerce Tools',
+    iconName: 'Tag',
+    isNew: true,
+    isFeatured: true,
+    badge: 'New',
+    tags: ['meesho', 'shipping label', 'label crop', 'sku sort', 'thermal label', 'pdf'],
+  },
+  {
+    id: 'meesho-qr-labels',
+    name: 'Meesho QR Labels',
+    slug: 'meesho-qr-labels',
+    href: '/tools/meesho-qr-labels',
+    description:
+      'Add your Meesho shop QR code onto every shipping label so customers can scan to follow and review you. Crops invoices, sorts by SKU or courier, and merges shops.',
+    shortDescription: 'Embed your shop QR code on every shipping label automatically.',
+    categoryId: 'ecommerce-tools',
+    categoryName: 'E-Commerce Tools',
+    iconName: 'QrCode',
+    isNew: true,
+    badge: 'New',
+    tags: ['meesho', 'qr code', 'shipping label', 'shop qr', 'ecommerce', 'pdf'],
+  },
+  {
+    id: 'pdf-crop',
+    name: 'PDF Crop',
+    slug: 'pdf-crop',
+    href: '/tools/pdf-crop',
+    description:
+      'Draw a rectangle on any multi-page PDF and batch crop all pages at once in your browser. Ideal for trimming shipping labels before thermal printing.',
+    shortDescription: 'Draw a box to batch-crop multi-page shipping label PDFs.',
+    categoryId: 'ecommerce-tools',
+    categoryName: 'E-Commerce Tools',
+    iconName: 'Crop',
+    tags: ['pdf crop', 'trim pdf', 'shipping label', 'thermal paper', 'ecommerce', 'batch crop'],
+  },
+  {
+    id: 'pdf-layout',
+    name: 'PDF Layout',
+    slug: 'pdf-layout',
+    href: '/tools/pdf-layout',
+    description:
+      'Combine 2, 4, 6, or 8 shipping labels onto a single A4 or Letter page with clean margins and optional cut guides to save ink and paper.',
+    shortDescription: 'Combine 2, 4, 6, or 8 labels onto one A4 or Letter page.',
+    categoryId: 'ecommerce-tools',
+    categoryName: 'E-Commerce Tools',
+    iconName: 'LayoutGrid',
+    tags: ['pdf layout', 'a4 labels', '2x2', '2x4', 'shipping labels', 'print', 'ecommerce'],
   },
 ];
 

@@ -13,6 +13,7 @@ import {
   Globe,
   Type,
   MessageSquare,
+  ShoppingBag,
   Zap,
 } from 'lucide-react';
 import { TOOL_CATEGORIES, SITE_CONFIG } from '@/data/tools';
@@ -25,6 +26,7 @@ const categoryIcons: Record<string, React.ElementType> = {
   'pdf-tools': FileText,
   'seo-tools': Globe,
   'whatsapp-tools': MessageSquare,
+  'ecommerce-tools': ShoppingBag,
 };
 
 export function Navbar() {
