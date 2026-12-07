@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Free online text to speech converter. Convert written scripts into natural sounding human voices directly in your browser with custom pitch, speed, and accents.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/text-to-speech-demo',
+    canonical: 'https://www.ihatetools.online/tools/text-to-speech-demo',
   },
 };
 
@@ -16,11 +16,11 @@ export default function TextToSpeechPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/text-to-speech-demo',
+        '@id': 'https://www.ihatetools.online/tools/text-to-speech-demo',
         name: 'Text to Speech Voice Demo Online',
         applicationCategory: 'MultimediaApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/text-to-speech-demo',
+        url: 'https://www.ihatetools.online/tools/text-to-speech-demo',
         description: 'Convert text to natural-sounding human speech in real-time.',
         offers: {
           '@type': 'Offer',
@@ -31,10 +31,10 @@ export default function TextToSpeechPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'Text to Speech', item: 'https://ihatetools.online/tools/text-to-speech-demo' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://www.ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'Text to Speech', item: 'https://www.ihatetools.online/tools/text-to-speech-demo' },
         ],
       },
     ],

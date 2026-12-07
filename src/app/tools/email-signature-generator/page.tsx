@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Design professional HTML email signatures for Gmail, Outlook, Apple Mail, and Yahoo. Customize company logo, phone, website, and social links with 1-click HTML copy.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/email-signature-generator',
+    canonical: 'https://www.ihatetools.online/tools/email-signature-generator',
   },
 };
 
@@ -16,11 +16,11 @@ export default function EmailSignaturePage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/email-signature-generator',
+        '@id': 'https://www.ihatetools.online/tools/email-signature-generator',
         name: 'Professional Email Signature Generator',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/email-signature-generator',
+        url: 'https://www.ihatetools.online/tools/email-signature-generator',
         description: 'Create professional HTML email signatures for Gmail, Outlook, and Apple Mail.',
         offers: {
           '@type': 'Offer',
@@ -31,10 +31,10 @@ export default function EmailSignaturePage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'Email Signature Generator', item: 'https://ihatetools.online/tools/email-signature-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://www.ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'Email Signature Generator', item: 'https://www.ihatetools.online/tools/email-signature-generator' },
         ],
       },
     ],

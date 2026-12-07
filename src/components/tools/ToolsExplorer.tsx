@@ -46,6 +46,12 @@ import {
   Tag,
   Crop,
   LayoutGrid,
+  Link2,
+  Clock,
+  CalendarClock,
+  FileCode,
+  MonitorSmartphone,
+  Server,
 } from 'lucide-react';
 import { TOOL_CATEGORIES, TOOLS, ToolItem, SITE_CONFIG } from '@/data/tools';
 
@@ -83,6 +89,12 @@ const iconMap: Record<string, React.ElementType> = {
   Tag,
   Crop,
   LayoutGrid,
+  Link2,
+  Clock,
+  CalendarClock,
+  FileCode,
+  MonitorSmartphone,
+  Server,
 };
 
 const categoryIconMap: Record<string, React.ElementType> = {

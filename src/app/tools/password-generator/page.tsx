@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Free online password generator. Generate ultra-secure, cryptographically random passwords with custom lengths, uppercase/lowercase letters, digits, symbols, and no confusing characters.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/password-generator',
+    canonical: 'https://www.ihatetools.online/tools/password-generator',
   },
 };
 
@@ -16,11 +16,11 @@ export default function PasswordGeneratorPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/password-generator',
+        '@id': 'https://www.ihatetools.online/tools/password-generator',
         name: 'Secure Password Generator Online',
         applicationCategory: 'SecurityApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/password-generator',
+        url: 'https://www.ihatetools.online/tools/password-generator',
         description:
           'Free online tool to generate strong, cryptographically secure passwords locally in your web browser.',
         offers: {
@@ -32,10 +32,10 @@ export default function PasswordGeneratorPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'Password Generator', item: 'https://ihatetools.online/tools/password-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://www.ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'Password Generator', item: 'https://www.ihatetools.online/tools/password-generator' },
         ],
       },
     ],

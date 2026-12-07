@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Convert text case online instantly. Transform between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, and kebab-case. 100% free.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/case-converter',
+    canonical: 'https://www.ihatetools.online/tools/case-converter',
   },
 };
 
@@ -16,11 +16,11 @@ export default function CaseConverterPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/case-converter',
+        '@id': 'https://www.ihatetools.online/tools/case-converter',
         name: 'Case Converter & Text Transformer',
         applicationCategory: 'TextEditor',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/case-converter',
+        url: 'https://www.ihatetools.online/tools/case-converter',
         description: 'Transform text case to camelCase, snake_case, uppercase and Title Case.',
         offers: {
           '@type': 'Offer',
@@ -31,9 +31,9 @@ export default function CaseConverterPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Case Converter', item: 'https://ihatetools.online/tools/case-converter' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Case Converter', item: 'https://www.ihatetools.online/tools/case-converter' },
         ],
       },
     ],

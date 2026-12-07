@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Test, debug, and validate regular expressions with real-time match highlighting, capturing group extraction, and regex presets. 100% browser-native execution.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/regex-tester',
+    canonical: 'https://www.ihatetools.online/tools/regex-tester',
   },
 };
 
@@ -16,11 +16,11 @@ export default function RegexTesterPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/regex-tester',
+        '@id': 'https://www.ihatetools.online/tools/regex-tester',
         name: 'Regex Tester & Debugger',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/regex-tester',
+        url: 'https://www.ihatetools.online/tools/regex-tester',
         description: 'Test and debug regular expressions with instant real-time matches.',
         offers: {
           '@type': 'Offer',
@@ -31,9 +31,9 @@ export default function RegexTesterPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Regex Tester', item: 'https://ihatetools.online/tools/regex-tester' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Regex Tester', item: 'https://www.ihatetools.online/tools/regex-tester' },
         ],
       },
     ],

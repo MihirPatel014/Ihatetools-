@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Generate free, legally binding terms and conditions, terms of service, and user agreements for websites, mobile apps, and SaaS businesses. Customizable clauses and jurisdiction.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/terms-conditions-generator',
+    canonical: 'https://www.ihatetools.online/tools/terms-conditions-generator',
   },
 };
 
@@ -16,11 +16,11 @@ export default function TermsConditionsPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/terms-conditions-generator',
+        '@id': 'https://www.ihatetools.online/tools/terms-conditions-generator',
         name: 'Terms and Conditions Generator Online',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/terms-conditions-generator',
+        url: 'https://www.ihatetools.online/tools/terms-conditions-generator',
         description: 'Generate legally binding terms of service and user agreements for websites and applications.',
         offers: {
           '@type': 'Offer',
@@ -31,10 +31,10 @@ export default function TermsConditionsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://ihatetools.online/tools?category=utilities' },
-          { '@type': 'ListItem', position: 4, name: 'Terms & Conditions Generator', item: 'https://ihatetools.online/tools/terms-conditions-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Free Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Utilities', item: 'https://www.ihatetools.online/tools?category=utilities' },
+          { '@type': 'ListItem', position: 4, name: 'Terms & Conditions Generator', item: 'https://www.ihatetools.online/tools/terms-conditions-generator' },
         ],
       },
     ],

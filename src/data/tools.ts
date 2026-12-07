@@ -30,7 +30,7 @@ export const SITE_CONFIG = {
   tagline: 'Free Online Tools for Everyone',
   description:
     'ihatetools is your suite of 100% free, private, instant online tools for developers, marketers, and teams. No signup, no tracking, zero uploads.',
-  url: 'https://ihatetools.online',
+  url: 'https://www.ihatetools.online',
   twitterHandle: '@ihatetools',
 };
 
@@ -51,7 +51,7 @@ export const TOOL_CATEGORIES: ToolCategory[] = [
     iconName: 'Code2',
     description: 'Format, validate, debug, and convert code, data formats, and API payloads.',
     color: '#0EA5E9',
-    count: 6,
+    count: 12,
   },
   {
     id: 'text-tools',
@@ -540,6 +540,98 @@ export const TOOLS: ToolItem[] = [
     categoryName: 'E-Commerce Tools',
     iconName: 'LayoutGrid',
     tags: ['pdf layout', 'a4 labels', '2x2', '2x4', 'shipping labels', 'print', 'ecommerce'],
+  },
+
+  // Additional Developer Tools
+  {
+    id: 'url-encoder-decoder',
+    name: 'URL Encoder & Decoder',
+    slug: 'url-encoder-decoder',
+    href: '/tools/url-encoder-decoder',
+    description:
+      'Encode and decode URLs, query parameters, and URI components instantly in your browser with live query string breakdown.',
+    shortDescription: 'Encode, decode, and inspect URL query parameters.',
+    categoryId: 'developer-tools',
+    categoryName: 'Developer Tools',
+    iconName: 'Link2',
+    isNew: true,
+    badge: 'New',
+    tags: ['url encoder', 'url decoder', 'percent encoding', 'query string', 'developer'],
+  },
+  {
+    id: 'unix-timestamp-converter',
+    name: 'Unix Timestamp Converter',
+    slug: 'unix-timestamp-converter',
+    href: '/tools/unix-timestamp-converter',
+    description:
+      'Convert Unix epoch timestamps (seconds or milliseconds) to human-readable UTC, local, and ISO 8601 dates and back.',
+    shortDescription: 'Convert Unix epoch timestamps to readable dates and back.',
+    categoryId: 'developer-tools',
+    categoryName: 'Developer Tools',
+    iconName: 'Clock',
+    isNew: true,
+    badge: 'New',
+    tags: ['unix timestamp', 'epoch converter', 'iso 8601', 'utc', 'developer'],
+  },
+  {
+    id: 'cron-expression-generator',
+    name: 'Cron Expression Generator',
+    slug: 'cron-expression-generator',
+    href: '/tools/cron-expression-generator',
+    description:
+      'Build, test, and understand 5-field cron schedule expressions with presets, human-readable descriptions, and next run previews.',
+    shortDescription: 'Build and preview 5-field cron schedule expressions.',
+    categoryId: 'developer-tools',
+    categoryName: 'Developer Tools',
+    iconName: 'CalendarClock',
+    isNew: true,
+    badge: 'New',
+    tags: ['cron', 'crontab', 'schedule', 'devops', 'developer'],
+  },
+  {
+    id: 'markdown-html-converter',
+    name: 'Markdown & HTML Converter',
+    slug: 'markdown-html-converter',
+    href: '/tools/markdown-html-converter',
+    description:
+      'Convert Markdown to clean HTML with live preview, or convert HTML back into clean Markdown locally in your browser.',
+    shortDescription: 'Convert Markdown to HTML and HTML to Markdown.',
+    categoryId: 'developer-tools',
+    categoryName: 'Developer Tools',
+    iconName: 'FileCode',
+    isNew: true,
+    badge: 'New',
+    tags: ['markdown to html', 'html to markdown', 'converter', 'developer'],
+  },
+  {
+    id: 'user-agent-parser',
+    name: 'User Agent Parser',
+    slug: 'user-agent-parser',
+    href: '/tools/user-agent-parser',
+    description:
+      'Parse any HTTP User-Agent string into browser name, version, rendering engine, OS, device type, and bot status.',
+    shortDescription: 'Inspect browser, OS, engine, and device from a User-Agent.',
+    categoryId: 'developer-tools',
+    categoryName: 'Developer Tools',
+    iconName: 'MonitorSmartphone',
+    isNew: true,
+    badge: 'New',
+    tags: ['user agent', 'browser parser', 'os detection', 'http header', 'developer'],
+  },
+  {
+    id: 'nginx-config-generator',
+    name: 'Nginx Config Generator',
+    slug: 'nginx-config-generator',
+    href: '/tools/nginx-config-generator',
+    description:
+      'Generate production-ready Nginx server blocks with HTTPS redirect, reverse proxy or static root, Gzip, and security headers.',
+    shortDescription: 'Generate production-ready Nginx server block configs.',
+    categoryId: 'developer-tools',
+    categoryName: 'Developer Tools',
+    iconName: 'Server',
+    isNew: true,
+    badge: 'New',
+    tags: ['nginx', 'server block', 'reverse proxy', 'ssl', 'devops', 'developer'],
   },
 ];
 

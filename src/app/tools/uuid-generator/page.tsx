@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Generate cryptographically random UUID v4 and time-sortable UUID v7 in bulk online. Customize uppercase, braces, and hyphens. 100% browser-native execution using Web Crypto API.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/uuid-generator',
+    canonical: 'https://www.ihatetools.online/tools/uuid-generator',
   },
 };
 
@@ -16,11 +16,11 @@ export default function UuidGeneratorPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/uuid-generator',
+        '@id': 'https://www.ihatetools.online/tools/uuid-generator',
         name: 'UUID / GUID Bulk Generator',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/uuid-generator',
+        url: 'https://www.ihatetools.online/tools/uuid-generator',
         description: 'Generate batch v4 and v7 UUIDs and GUIDs instantly.',
         offers: {
           '@type': 'Offer',
@@ -31,9 +31,9 @@ export default function UuidGeneratorPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'UUID Generator', item: 'https://ihatetools.online/tools/uuid-generator' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'UUID Generator', item: 'https://www.ihatetools.online/tools/uuid-generator' },
         ],
       },
     ],

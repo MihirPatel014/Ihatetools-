@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     'Real-time online word counter, character counter with and without spaces, sentence counter, estimated reading and speaking time, and keyword frequency analyzer.',
   alternates: {
-    canonical: 'https://ihatetools.online/tools/word-counter',
+    canonical: 'https://www.ihatetools.online/tools/word-counter',
   },
 };
 
@@ -16,11 +16,11 @@ export default function WordCounterPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        '@id': 'https://ihatetools.online/tools/word-counter',
+        '@id': 'https://www.ihatetools.online/tools/word-counter',
         name: 'Word & Character Counter',
         applicationCategory: 'TextEditor',
         operatingSystem: 'Any (Web Browser)',
-        url: 'https://ihatetools.online/tools/word-counter',
+        url: 'https://www.ihatetools.online/tools/word-counter',
         description: 'Real-time word, character, and sentence counter with reading time estimation.',
         offers: {
           '@type': 'Offer',
@@ -31,9 +31,9 @@ export default function WordCounterPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ihatetools.online' },
-          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://ihatetools.online/tools' },
-          { '@type': 'ListItem', position: 3, name: 'Word Counter', item: 'https://ihatetools.online/tools/word-counter' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.ihatetools.online' },
+          { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://www.ihatetools.online/tools' },
+          { '@type': 'ListItem', position: 3, name: 'Word Counter', item: 'https://www.ihatetools.online/tools/word-counter' },
         ],
       },
     ],
