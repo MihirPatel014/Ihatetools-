@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { SqlFormatterTool } from '@/components/tools/SqlFormatterTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online SQL Query Formatter & Beautifier | ihatetools',
+  title: 'Free Online SQL Query Formatter & Beautifier',
   description:
-    'Beautify, indent, and format messy SQL queries online. Supports PostgreSQL, MySQL, SQLite, T-SQL with keyword capitalization and minification. 100% browser execution.',
+    'Format and beautify SQL queries for PostgreSQL, MySQL, SQLite, and SQL Server instantly with clean indentation and zero server uploads.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/sql-formatter',
   },

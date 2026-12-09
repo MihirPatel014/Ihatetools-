@@ -79,6 +79,11 @@ export const metadata: Metadata = {
       'msvalidate.01': 'D67CDA13EE2CE70A0910155320A2582C',
     },
   },
+  other: {
+    'last-modified': '2026-12-09',
+    'article:published_time': '2026-10-01T00:00:00.000Z',
+    'article:modified_time': '2026-12-09T00:00:00.000Z',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -163,17 +168,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     },
                     'google_translate_element'
                   );
-                  setTimeout(function() {
-                    var el = document.getElementById('google_translate_element');
-                    if (el) {
-                      el.querySelectorAll('img').forEach(function(img) {
-                        if (!img.hasAttribute('alt')) img.setAttribute('alt', '');
-                      });
-                      el.querySelectorAll('select').forEach(function(sel) {
-                        if (!sel.hasAttribute('aria-label')) sel.setAttribute('aria-label', 'Website language');
-                      });
-                    }
-                  }, 500);
+                  function patchTranslateA11y() {
+                    document.querySelectorAll('img:not([alt])').forEach(function(img) {
+                      img.setAttribute('alt', '');
+                    });
+                    document.querySelectorAll('.goog-te-combo:not([aria-label])').forEach(function(sel) {
+                      sel.setAttribute('aria-label', 'Website language');
+                    });
+                  }
+                  patchTranslateA11y();
+                  setTimeout(patchTranslateA11y, 500);
+                  if (typeof MutationObserver !== 'undefined' && document.body) {
+                    var obs = new MutationObserver(patchTranslateA11y);
+                    obs.observe(document.body, { childList: true, subtree: true });
+                  }
                 }
               }
             `,

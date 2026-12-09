@@ -3,9 +3,9 @@ import { CompressPdfTool } from '@/components/tools/CompressPdfTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Compressor | Reduce PDF File Size Online | ihatetools',
+  title: 'Free PDF Compressor Online — Reduce Size',
   description:
-    'Compress PDF files online for free. Reduce PDF size while maintaining maximum quality, directly in your browser. No upload to servers needed.',
+    'Compress PDF files online for free in your browser. Reduce document file size while preserving crisp text and image quality with zero uploads.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/compress-pdf`,
   },

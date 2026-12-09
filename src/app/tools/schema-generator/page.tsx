@@ -3,9 +3,9 @@ import { SchemaGeneratorTool } from '@/components/tools/SchemaGeneratorTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Schema JSON-LD Generator | Structured Data Builder | ihatetools',
+  title: 'Free Schema JSON-LD Generator for SEO',
   description:
-    'Generate Google-compliant JSON-LD structured data for FAQ, Article, Organization, and SoftwareApplication schemas. Boost rich search results instantly.',
+    'Create Google-ready JSON-LD structured data for Articles, Products, FAQs, Local Businesses, and Breadcrumbs with instant validation.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/schema-generator`,
   },

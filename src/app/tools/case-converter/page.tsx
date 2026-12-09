@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { CaseConverterTool } from '@/components/tools/CaseConverterTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online Case Converter | Title Case, camelCase, UPPERCASE & snake_case',
+  title: 'Free Online Case Converter & Text Formatter',
   description:
-    'Convert text case online instantly. Transform between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, and kebab-case. 100% free.',
+    'Convert text between camelCase, snake_case, kebab-case, Title Case, UPPERCASE, and lowercase instantly in your browser with zero uploads.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/case-converter',
   },

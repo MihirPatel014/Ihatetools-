@@ -41,11 +41,33 @@ export function ToolEducationalContent({ content, className = '' }: Props) {
     references,
   } = content;
 
+  const faqJsonLd =
+    faqs && faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: faq.answer,
+            },
+          })),
+        }
+      : null;
+
   return (
     <article
       className={`max-w-4xl mx-auto mt-12 sm:mt-16 space-y-12 sm:space-y-16 text-slate-800 ${className}`}
       aria-label={`Educational Guide and Mathematical Reference for ${toolName}`}
     >
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       {/* ─────────────────────────────────────────────────────────────
           1. Editorial Header & Authority Banner
       ───────────────────────────────────────────────────────────── */}

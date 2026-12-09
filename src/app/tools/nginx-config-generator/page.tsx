@@ -3,9 +3,9 @@ import { NginxConfigGeneratorTool } from '@/components/tools/NginxConfigGenerato
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Nginx Config Generator | Server Block & SSL Builder',
+  title: 'Free Nginx Server Block Config Generator',
   description:
-    'Generate production-ready Nginx server blocks for reverse proxies or static SPAs with HTTPS redirect, Gzip, and security headers.',
+    'Generate production-ready Nginx server blocks for reverse proxies or static SPAs with HTTPS redirect, Gzip compression, and security headers.',
   alternates: { canonical: `${SITE_CONFIG.url}/tools/nginx-config-generator` },
   openGraph: {
     title: 'Free Nginx Config Generator | ihatetools',

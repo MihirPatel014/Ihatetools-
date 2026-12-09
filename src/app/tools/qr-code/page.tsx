@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { QrCodeTool } from '@/components/tools/QrCodeTool';
 
 export const metadata: Metadata = {
-  title: 'Free QR Code Generator | Create Custom QR Codes Online (PNG & SVG)',
+  title: 'Free QR Code Generator (PNG & SVG Export)',
   description:
-    'Free online QR code generator. Create custom QR codes for URLs, WiFi networks, vCard contacts, WhatsApp chats, and UPI payments. Custom colors, sizes up to 1024px, error correction, and instant PNG/SVG vector download with no watermarks.',
+    'Create custom QR codes for URLs, Wi-Fi, vCards, and WhatsApp with custom colors, logos, and instant PNG or SVG download in your browser.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/qr-code',
   },

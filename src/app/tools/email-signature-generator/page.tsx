@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { EmailSignatureTool } from '@/components/tools/EmailSignatureTool';
 
 export const metadata: Metadata = {
-  title: 'Free HTML Email Signature Generator | Gmail, Outlook & Apple Mail',
+  title: 'Free HTML Email Signature Generator Online',
   description:
-    'Design professional HTML email signatures for Gmail, Outlook, Apple Mail, and Yahoo. Customize company logo, phone, website, and social links with 1-click HTML copy.',
+    'Create professional HTML email signatures for Gmail, Outlook, and Apple Mail. Customize templates, social links, and copy clean table markup.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/email-signature-generator',
   },

@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { TextCleanerTool } from '@/components/tools/TextCleanerTool';
 
 export const metadata: Metadata = {
-  title: 'Clean Text & Text Formatting Online | Free Text Cleaner Tool',
+  title: 'Free Online Text Cleaner & HTML Stripper',
   description:
-    'Free online text cleaner and text formatting tool. Remove extra whitespace, strip HTML tags and attributes, eliminate duplicate lines, decode entities, change letter case, remove non-ASCII/emojis, convert quotes, and find-replace in your browser.',
+    'Remove extra spaces, line breaks, duplicate lines, and HTML tags from text instantly. Clean and normalize messy text in your browser.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/text-cleaner',
   },

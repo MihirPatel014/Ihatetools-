@@ -3,9 +3,9 @@ import { PdfToJpgTool } from '@/components/tools/PdfToJpgTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF to JPG Converter | PDF to PNG Online | ihatetools',
+  title: 'Free PDF to JPG & PNG Converter Online',
   description:
-    'Convert PDF pages to high-resolution JPG or PNG images online for free. Adjust quality and DPI, works entirely in your browser.',
+    'Convert PDF pages to high-resolution JPG or PNG images online for free. Extract pages in seconds directly inside your browser.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/pdf-to-jpg`,
   },

@@ -3,9 +3,9 @@ import { MeeshoQrLabelsTool } from '@/components/tools/MeeshoQrLabelsTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Meesho QR Labels | Add Shop QR Code to Shipping Labels',
+  title: 'Meesho QR Labels — Shop QR on Shipping PDF',
   description:
-    'Add your Meesho shop QR code onto every shipping label. Crops invoices, sorts by SKU or courier, and merges multiple shops.',
+    'Add your Meesho shop QR code onto every shipping label. Crops invoices, sorts by SKU or courier, and merges multiple shops in one run.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/meesho-qr-labels`,
   },

@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { TextToSpeechTool } from '@/components/tools/TextToSpeechTool';
 
 export const metadata: Metadata = {
-  title: 'Free Text to Speech Demo | Natural Voice AI Reader Online',
+  title: 'Free Online Text to Speech Voice Reader',
   description:
-    'Free online text to speech converter. Convert written scripts into natural sounding human voices directly in your browser with custom pitch, speed, and accents.',
+    'Convert written text into natural-sounding speech with adjustable voice, pitch, and speed directly in your browser with zero signups.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/text-to-speech-demo',
   },

@@ -1,0 +1,59 @@
+# ihatetools
+
+> Free, private, 100% browser-based online tools for developers, e-commerce sellers, marketers, and everyday productivity. Zero signups, zero tracking, and no server uploads.
+
+- Website: https://www.ihatetools.online
+- Tools Directory: https://www.ihatetools.online/tools
+- Blog & Guides: https://www.ihatetools.online/blog
+- Sitemap: https://www.ihatetools.online/sitemap.xml
+
+## E-Commerce Tools
+- [Price & Profit Calculator](https://www.ihatetools.online/tools/price-profit-calculator): Calculate real e-commerce profit after returns, RTO, GST & ITC, plus breakeven listing price.
+- [Label Crop & Sort](https://www.ihatetools.online/tools/label-crop-sort): Crop tax invoices from Meesho Sub Order Labels PDFs, sort by SKU or courier, merge shops, and print bold SKU, size, and qty.
+- [Meesho QR Labels](https://www.ihatetools.online/tools/meesho-qr-labels): Add your Meesho shop QR code onto every shipping label in your browser.
+- [PDF Crop](https://www.ihatetools.online/tools/pdf-crop): Draw a rectangle on a multi-page PDF and batch crop all pages at once.
+- [PDF Layout](https://www.ihatetools.online/tools/pdf-layout): Combine 2, 4, 6, or 8 shipping labels onto a single A4 or Letter page.
+
+## Developer Tools
+- [JSON Formatter & Validator](https://www.ihatetools.online/tools/json-formatter): Format, validate, minify, and inspect JSON payloads.
+- [Base64 Encoder / Decoder](https://www.ihatetools.online/tools/base64-converter): Encode and decode Base64 text and files.
+- [JWT Debugger](https://www.ihatetools.online/tools/jwt-debugger): Decode and inspect JWT headers, payloads, and claims.
+- [SQL Formatter](https://www.ihatetools.online/tools/sql-formatter): Beautify and format SQL queries.
+- [Regex Tester](https://www.ihatetools.online/tools/regex-tester): Test regular expressions with live match highlighting.
+- [UUID Generator](https://www.ihatetools.online/tools/uuid-generator): Generate UUID v4 identifiers in bulk.
+- [URL Encoder & Decoder](https://www.ihatetools.online/tools/url-encoder-decoder): Percent-encode/decode URLs and parse query parameters.
+- [Unix Timestamp Converter](https://www.ihatetools.online/tools/unix-timestamp-converter): Convert Unix epoch timestamps to UTC, ISO 8601, and local dates.
+- [Cron Expression Generator](https://www.ihatetools.online/tools/cron-expression-generator): Build and preview 5-field cron schedule expressions.
+- [Markdown & HTML Converter](https://www.ihatetools.online/tools/markdown-html-converter): Convert Markdown to clean HTML and HTML back to Markdown.
+- [User Agent Parser](https://www.ihatetools.online/tools/user-agent-parser): Parse browser, rendering engine, OS, and device from User-Agent strings.
+- [Nginx Config Generator](https://www.ihatetools.online/tools/nginx-config-generator): Generate Nginx server blocks for reverse proxies and static SPAs.
+
+## PDF, Text, SEO & Utility Tools
+- [Merge PDF](https://www.ihatetools.online/tools/merge-pdf)
+- [Split PDF](https://www.ihatetools.online/tools/split-pdf)
+- [Compress PDF](https://www.ihatetools.online/tools/compress-pdf)
+- [PDF to JPG](https://www.ihatetools.online/tools/pdf-to-jpg)
+- [Word Counter](https://www.ihatetools.online/tools/word-counter)
+- [Case Converter](https://www.ihatetools.online/tools/case-converter)
+- [Text Cleaner](https://www.ihatetools.online/tools/text-cleaner)
+- [QR Code Generator](https://www.ihatetools.online/tools/qr-code)
+- [Password Generator](https://www.ihatetools.online/tools/password-generator)
+- [Meta Tag Generator](https://www.ihatetools.online/tools/meta-tag-generator)
+- [Schema JSON-LD Generator](https://www.ihatetools.online/tools/schema-generator)
+- [WhatsApp Direct Link Generator](https://www.ihatetools.online/tools/whatsapp-link-generator)
+- [WhatsApp Widget Generator](https://www.ihatetools.online/tools/whatsapp-widget-generator)
+- [Email Signature Generator](https://www.ihatetools.online/tools/email-signature-generator)
+- [Contact Form Generator](https://www.ihatetools.online/tools/contact-form-generator)
+- [Privacy Policy Generator](https://www.ihatetools.online/tools/privacy-policy-generator)
+- [Terms & Conditions Generator](https://www.ihatetools.online/tools/terms-conditions-generator)
+- [LCM Calculator](https://www.ihatetools.online/tools/lcm-calculator)
+- [Text to Speech](https://www.ihatetools.online/tools/text-to-speech-demo)
+
+## Guides & Documentation
+- [JSON Formatting Guide](https://www.ihatetools.online/blog/json-formatter-guide)
+- [QR Code Generator Guide](https://www.ihatetools.online/blog/qr-code-generator-guide)
+- [Base64 Encode & Decode Guide](https://www.ihatetools.online/blog/base64-encode-decode-guide)
+- [Password Generator Best Practices](https://www.ihatetools.online/blog/password-generator-best-practices)
+- [Word Counter Tips](https://www.ihatetools.online/blog/word-counter-tips)
+- [Privacy Policy](https://www.ihatetools.online/privacy-policy)
+- [Terms of Service](https://www.ihatetools.online/terms)

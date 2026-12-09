@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { TermsConditionsTool } from '@/components/tools/TermsConditionsTool';
 
 export const metadata: Metadata = {
-  title: 'Free Terms and Conditions Generator | Terms of Service Maker',
+  title: 'Free Terms & Conditions Generator Online',
   description:
-    'Generate free, legally binding terms and conditions, terms of service, and user agreements for websites, mobile apps, and SaaS businesses. Customizable clauses and jurisdiction.',
+    'Generate custom Terms and Conditions for websites, e-commerce stores, and SaaS apps in seconds. Export clean HTML or plain text.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/terms-conditions-generator',
   },

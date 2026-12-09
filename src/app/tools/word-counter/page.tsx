@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { WordCounterTool } from '@/components/tools/WordCounterTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online Word & Character Counter | Reading Time & Keyword Density',
+  title: 'Free Online Word & Character Counter Tool',
   description:
-    'Real-time online word counter, character counter with and without spaces, sentence counter, estimated reading and speaking time, and keyword frequency analyzer.',
+    'Count words, characters, sentences, paragraphs, reading time, and keyword density in real time inside your browser with zero uploads.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/word-counter',
   },

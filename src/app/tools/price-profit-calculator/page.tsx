@@ -3,7 +3,7 @@ import { PriceProfitCalculatorTool } from '@/components/tools/PriceProfitCalcula
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free E-Commerce Price & Profit Calculator | GST, Returns & RTO',
+  title: 'E-Commerce Price & Profit Calculator (GST)',
   description:
     'Calculate real e-commerce profit after returns, RTO, GST & ITC. Find your breakeven listing price and max sustainable return rate.',
   alternates: {

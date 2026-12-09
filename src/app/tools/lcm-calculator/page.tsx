@@ -7,9 +7,9 @@ import { LCM_CALCULATOR_CONTENT } from '@/data/tool-content/lcm-calculator';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free LCM Calculator (Least Common Multiple) | 4 Step-by-Step Methods',
+  title: 'Free LCM Calculator — Step-by-Step Guide',
   description:
-    'Calculate the Least Common Multiple (LCM) of 2 to 10 numbers online. View complete step-by-step proofs using Prime Factorization, Ladder Division, Listing Multiples, and the Euclidean GCD Formula.',
+    'Calculate the Least Common Multiple (LCM) of two or more numbers online with step-by-step Prime Factorization, Ladder, and GCD solutions.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/lcm-calculator`,
   },

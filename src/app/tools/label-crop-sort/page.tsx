@@ -3,9 +3,9 @@ import { LabelCropSortTool } from '@/components/tools/LabelCropSortTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Meesho Label Crop & Sort | Crop Tax Invoice & Sort by SKU',
+  title: 'Meesho Label Crop, Sort & Merge PDF Tool',
   description:
-    'Crop tax invoices from Meesho Sub Order Labels PDFs, sort by SKU or courier, merge shops, and print bold SKU, size & qty.',
+    'Crop tax invoices from Meesho Sub Order Labels PDFs, sort by SKU or courier, merge shops, and print bold SKU, size, and quantity.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/label-crop-sort`,
   },

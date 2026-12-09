@@ -3,7 +3,7 @@ import { PdfCropTool } from '@/components/tools/PdfCropTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Crop Tool | Batch Crop Shipping Label PDFs Online',
+  title: 'Free PDF Crop Tool — Batch Trim Labels',
   description:
     'Draw a rectangle on a multi-page PDF and batch crop all pages in your browser. Ideal for trimming shipping labels for thermal printing.',
   alternates: {

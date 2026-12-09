@@ -5,7 +5,7 @@ import { BLOG_POSTS } from '@/data/blog';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Guides, Tutorials & Technical Articles | ihatetools Blog',
+  title: 'Guides, Tutorials & Technical Articles',
   description:
     'Developer guides and tutorials on JSON formatting, password security, QR codes, Base64 conversion, SEO meta tags, and free online utilities.',
   alternates: {

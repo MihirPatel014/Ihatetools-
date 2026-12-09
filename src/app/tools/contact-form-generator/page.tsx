@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { ContactFormGeneratorTool } from '@/components/tools/ContactFormGeneratorTool';
 
 export const metadata: Metadata = {
-  title: 'Free Contact Form Generator | Create HTML Contact Forms Online',
+  title: 'Free HTML Contact Form Generator Online',
   description:
-    'Free online contact form generator. Create responsive HTML/CSS contact forms with custom fields, validation, and ready-to-paste embed code. Compatible with WordPress, Webflow, and Shopify.',
+    'Build responsive HTML contact forms with Tailwind CSS, validation, and instant code export. Customize fields and copy clean markup in seconds.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/contact-form-generator',
   },

@@ -3,9 +3,9 @@ import { MetaTagGeneratorTool } from '@/components/tools/MetaTagGeneratorTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Meta Tag Generator | SEO, OpenGraph & Twitter Card Tags | ihatetools',
+  title: 'Free Meta Tag, OpenGraph & SEO Generator',
   description:
-    'Generate complete HTML meta tags for SEO, Open Graph, and Twitter Cards instantly. Preview your Google search snippet and copy ready-to-paste tags.',
+    'Generate complete HTML SEO meta tags, Open Graph cards, and Twitter Card tags with live Google SERP and social preview in your browser.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/meta-tag-generator`,
   },

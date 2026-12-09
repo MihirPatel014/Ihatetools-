@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { RegexTesterTool } from '@/components/tools/RegexTesterTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online Regex Tester & Debugger | ihatetools',
+  title: 'Free Online Regex Tester & Debugger Tool',
   description:
-    'Test, debug, and validate regular expressions with real-time match highlighting, capturing group extraction, and regex presets. 100% browser-native execution.',
+    'Test and debug regular expressions with real-time match highlighting, capture groups, and pattern presets directly in your browser.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/regex-tester',
   },

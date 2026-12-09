@@ -3,9 +3,9 @@ import { PdfLayoutTool } from '@/components/tools/PdfLayoutTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Label Layout | Combine 2, 4, 6 or 8 Labels on A4',
+  title: 'Free PDF Label Layout — 2 to 8 per A4 Page',
   description:
-    'Save ink and paper by combining 2, 4, 6, or 8 shipping labels onto a single A4 or Letter page with clean margins and cut guides.',
+    'Save ink and paper by combining 2, 4, 6, or 8 shipping labels onto a single A4 or Letter page with clean margins and dashed cut guides.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/pdf-layout`,
   },

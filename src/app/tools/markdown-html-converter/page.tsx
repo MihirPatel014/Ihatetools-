@@ -3,9 +3,9 @@ import { MarkdownHtmlConverterTool } from '@/components/tools/MarkdownHtmlConver
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Markdown to HTML & HTML to Markdown Converter',
+  title: 'Free Markdown to HTML & HTML Converter',
   description:
-    'Convert Markdown into clean semantic HTML or convert HTML markup back into readable Markdown locally in your browser.',
+    'Convert Markdown into clean semantic HTML or convert HTML markup back into readable Markdown locally in your browser with instant copy.',
   alternates: { canonical: `${SITE_CONFIG.url}/tools/markdown-html-converter` },
   openGraph: {
     title: 'Free Markdown & HTML Converter | ihatetools',

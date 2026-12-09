@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { PrivacyPolicyTool } from '@/components/tools/PrivacyPolicyTool';
 
 export const metadata: Metadata = {
-  title: 'Free Privacy Policy Generator | GDPR & CCPA Compliant Policy Maker',
+  title: 'Free GDPR & CCPA Privacy Policy Generator',
   description:
-    'Generate a free, legally compliant privacy policy for websites, mobile applications, SaaS, and ecommerce stores with GDPR, CCPA, cookies, and Google Analytics disclosures.',
+    'Generate a compliant privacy policy for websites, SaaS, and mobile apps with GDPR, CCPA, cookie, and analytics disclosures in seconds.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/privacy-policy-generator',
   },

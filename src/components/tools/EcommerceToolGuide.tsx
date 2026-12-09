@@ -37,11 +37,36 @@ export function EcommerceToolGuide({
   faqs,
   relatedTools,
 }: EcommerceToolGuideProps) {
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer,
+      },
+    })),
+  };
+
   return (
     <section className="mt-12 space-y-10" aria-label="Tool Guide and Frequently Asked Questions">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <div className="text-xs text-gray-500">
+        Last updated: <time dateTime="2026-12-09">December 9, 2026</time>
+      </div>
       {/* How It Works */}
       <div className="bg-white rounded-2xl border border-gray-200 p-6 sm:p-8 shadow-sm">
-        <h2 className="text-xl font-bold text-gray-900 mb-6">{howItWorksTitle}</h2>
+        <h2 className="text-xl font-bold text-gray-900 mb-2">
+          {howItWorksTitle.endsWith('?') ? howItWorksTitle : `How does it work? (${howItWorksTitle})`}
+        </h2>
+        <p className="text-sm text-gray-600 mb-6">
+          Follow these three simple steps to process everything locally in your browser with zero uploads or signups.
+        </p>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {steps.map((step, idx) => (
             <div key={step.title} className="rounded-xl bg-gray-50 border border-gray-100 p-5">

@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { WhatsAppWidgetTool } from '@/components/tools/WhatsAppWidgetTool';
 
 export const metadata: Metadata = {
-  title: 'Free WhatsApp Widget Generator | Floating Chat Button for Website',
+  title: 'Free WhatsApp Chat Widget Generator Online',
   description:
-    'Generate a free, lightweight floating WhatsApp chat widget for any website. Customize button position, colors, brand messages, pre-filled text, and copy ready-to-paste HTML code.',
+    'Create a floating WhatsApp chat button widget for any website with custom colors, greeting message, and one-line HTML embed code.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/whatsapp-widget-generator',
   },

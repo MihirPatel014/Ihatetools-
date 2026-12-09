@@ -4,8 +4,8 @@ import { FileText, ArrowLeft } from 'lucide-react';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: `Terms of Service | ${SITE_CONFIG.name}`,
-  description: `Terms of Service for ${SITE_CONFIG.name}. Free, fair, and simple terms for using our 100% browser-based online tools.`,
+  title: 'Terms of Service — Free Online Utilities',
+  description: 'Read the Terms of Service for ihatetools. Simple, fair terms for using our 100% free, private, browser-based online developer and PDF tools.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/terms`,
   },
@@ -45,7 +45,9 @@ export default function TermsPage() {
           </div>
           <div>
             <h1 className="text-3xl font-bold text-slate-900">Terms of Service</h1>
-            <p className="text-sm text-slate-500 mt-0.5">Last updated: {lastUpdated}</p>
+            <p className="text-sm text-slate-500 mt-0.5">
+              Last updated: <time dateTime="2026-10-31">{lastUpdated}</time>
+            </p>
           </div>
         </div>
 

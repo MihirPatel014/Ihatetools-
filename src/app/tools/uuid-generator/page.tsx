@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { UuidGeneratorTool } from '@/components/tools/UuidGeneratorTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online UUID / GUID Bulk Generator (v4 & v7) | ihatetools',
+  title: 'Free Bulk UUID v4 & v7 Generator Online',
   description:
-    'Generate cryptographically random UUID v4 and time-sortable UUID v7 in bulk online. Customize uppercase, braces, and hyphens. 100% browser-native execution using Web Crypto API.',
+    'Generate cryptographically random UUID v4 and time-ordered UUID v7 identifiers in bulk with instant one-click copy and export.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/uuid-generator',
   },

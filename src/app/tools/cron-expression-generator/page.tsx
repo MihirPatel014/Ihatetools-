@@ -3,9 +3,9 @@ import { CronExpressionTool } from '@/components/tools/CronExpressionTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Cron Expression Generator & Tester | Crontab Builder',
+  title: 'Free Cron Expression Generator & Tester',
   description:
-    'Build, test, and understand 5-field cron schedule expressions with presets, plain-English explanations, and next run previews.',
+    'Build, test, and understand 5-field cron schedule expressions with presets, plain-English explanations, and next scheduled run previews.',
   alternates: { canonical: `${SITE_CONFIG.url}/tools/cron-expression-generator` },
   openGraph: {
     title: 'Free Cron Expression Generator & Tester | ihatetools',

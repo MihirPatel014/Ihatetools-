@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { PasswordGeneratorTool } from '@/components/tools/PasswordGeneratorTool';
 
 export const metadata: Metadata = {
-  title: 'Free Password Generator | Strong Random Password Maker | ihatetools',
+  title: 'Free Strong Password & Passphrase Maker',
   description:
-    'Free online password generator. Generate ultra-secure, cryptographically random passwords with custom lengths, uppercase/lowercase letters, digits, symbols, and no confusing characters.',
+    'Generate cryptographically secure random passwords and passphrases using Web Crypto API. Customize length and character sets with zero tracking.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/password-generator',
   },

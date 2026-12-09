@@ -3,9 +3,9 @@ import { MergePdfTool } from '@/components/tools/MergePdfTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Merger | Combine PDF Files Online | ihatetools',
+  title: 'Free PDF Merger — Combine PDFs Online',
   description:
-    'Merge multiple PDF files into one document online for free. Drag, drop, reorder, and combine PDFs instantly in your browser.',
+    'Merge multiple PDF files into one document online for free. Drag, drop, reorder, and combine PDFs instantly in your browser safely.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/merge-pdf`,
   },

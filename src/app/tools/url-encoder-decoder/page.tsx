@@ -3,9 +3,9 @@ import { UrlEncoderDecoderTool } from '@/components/tools/UrlEncoderDecoderTool'
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free URL Encoder & Decoder | Query String Parser',
+  title: 'Free URL Encoder, Decoder & Query Parser',
   description:
-    'Encode and decode URLs, URI components, and query strings instantly in your browser with automatic parameter breakdown.',
+    'Encode and decode URLs, URI components, and query strings instantly in your browser with automatic query parameter breakdown.',
   alternates: { canonical: `${SITE_CONFIG.url}/tools/url-encoder-decoder` },
   openGraph: {
     title: 'Free URL Encoder & Decoder | ihatetools',

@@ -3,9 +3,9 @@ import { UnixTimestampTool } from '@/components/tools/UnixTimestampTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Unix Timestamp Converter | Epoch to Date Online',
+  title: 'Free Unix Timestamp & Epoch Converter',
   description:
-    'Convert Unix epoch timestamps (seconds or milliseconds) to UTC, ISO 8601, and local dates and back with a live epoch clock.',
+    'Convert Unix epoch timestamps in seconds or milliseconds to UTC, ISO 8601, and local dates and back with a live epoch clock.',
   alternates: { canonical: `${SITE_CONFIG.url}/tools/unix-timestamp-converter` },
   openGraph: {
     title: 'Free Unix Timestamp Converter | ihatetools',

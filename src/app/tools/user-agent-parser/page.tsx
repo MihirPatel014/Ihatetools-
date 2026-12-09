@@ -3,9 +3,9 @@ import { UserAgentParserTool } from '@/components/tools/UserAgentParserTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free User Agent Parser | Detect Browser, OS & Device',
+  title: 'Free HTTP User Agent Parser & Inspector',
   description:
-    'Parse any HTTP User-Agent string into browser name, version, rendering engine, operating system, and device type online.',
+    'Parse any HTTP User-Agent string into browser name, version, rendering engine, operating system, and device type in your browser.',
   alternates: { canonical: `${SITE_CONFIG.url}/tools/user-agent-parser` },
   openGraph: {
     title: 'Free User Agent Parser | ihatetools',

@@ -5,9 +5,9 @@ import { JSON_FORMATTER_CONTENT } from '@/data/tool-content/json-formatter';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free Online JSON Formatter & Validator | Beautify, Minify & Fix JSON',
+  title: 'Free JSON Formatter, Validator & Minifier',
   description:
-    'Best free online JSON Formatter, Validator & Beautifier. Inspect syntax errors, auto-repair trailing commas & single quotes, minify JSON, and explore interactive tree view 100% client-side.',
+    'Format, validate, beautify, and minify JSON payloads instantly in your browser. Spot syntax errors with line numbers and zero server uploads.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/json-formatter`,
   },

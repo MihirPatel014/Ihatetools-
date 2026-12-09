@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { Base64Tool } from '@/components/tools/Base64Tool';
 
 export const metadata: Metadata = {
-  title: 'Free Online Base64 Encoder / Decoder | ihatetools',
+  title: 'Free Online Base64 Encoder & Decoder Tool',
   description:
-    'Fast, secure, and free online Base64 encoder and decoder. Convert text, UTF-8 strings, and files to and from Base64 with URL-safe RFC 4648 support. 100% browser execution.',
+    'Encode and decode Base64 strings, text, and binary data instantly in your browser. Supports UTF-8 and URL-safe Base64 with zero server uploads.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/base64-converter',
   },

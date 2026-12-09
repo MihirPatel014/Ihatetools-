@@ -3,9 +3,9 @@ import { SplitPdfTool } from '@/components/tools/SplitPdfTool';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
-  title: 'Free PDF Splitter | Extract PDF Pages Online | ihatetools',
+  title: 'Free PDF Splitter — Extract Pages Online',
   description:
-    'Split PDF files by page range or extract individual pages online for free. No software needed, works entirely in your browser.',
+    'Split PDF files by page range or extract individual pages online for free. Fast, private, and 100% browser-based with zero uploads.',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/split-pdf`,
   },

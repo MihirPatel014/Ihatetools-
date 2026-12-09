@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import { JwtDebuggerTool } from '@/components/tools/JwtDebuggerTool';
 
 export const metadata: Metadata = {
-  title: 'Free Online JWT Token Debugger & Decoder | ihatetools',
+  title: 'Free Online JWT Token Debugger & Decoder',
   description:
-    'Decode, verify, and inspect JSON Web Tokens (JWT) headers and payloads without exposing secret keys. 100% client-side privacy, token expiration checker, and claims inspector.',
+    'Decode and inspect JSON Web Tokens (JWT) instantly in your browser. View header, payload claims, and expiration times without any uploads.',
   alternates: {
     canonical: 'https://www.ihatetools.online/tools/jwt-debugger',
   },

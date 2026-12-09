@@ -19,7 +19,7 @@ import { TOOL_CATEGORIES, TOOLS, SITE_CONFIG } from '@/data/tools';
 import { getAllPosts } from '@/data/blog';
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.name} — Free Online Tools for Developers & Everyone`,
+  title: 'Free Online Tools — 100% Private & Fast',
   description:
     'Free, private, browser-based online tools: JSON formatter, QR code generator, password maker, PDF tools, and more. Instant results, no signup.',
   alternates: { canonical: '/' },
