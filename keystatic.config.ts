@@ -1,11 +1,9 @@
 import { config, fields, collection } from '@keystatic/core';
 
-const hasGithubEnv = Boolean(
-  process.env.KEYSTATIC_GITHUB_CLIENT_ID &&
-    process.env.KEYSTATIC_GITHUB_CLIENT_SECRET &&
-    process.env.KEYSTATIC_SECRET
-);
-const useGithub = process.env.NODE_ENV !== 'development' && hasGithubEnv;
+// Local storage is only suitable for the local development server. In
+// production, always use the GitHub backend so a missing build-time secret
+// cannot silently ship an admin UI that attempts writes to Vercel's filesystem.
+const useGithub = process.env.NODE_ENV !== 'development';
 
 export default config({
   storage: useGithub
