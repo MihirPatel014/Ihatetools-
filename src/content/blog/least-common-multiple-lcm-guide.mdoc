@@ -1,0 +1,109 @@
+---
+title: 'How to Find the Least Common Multiple (LCM): 4 Methods With Examples'
+description: >-
+  Learn how to find the least common multiple (LCM) using listing, prime
+  factorization, ladder division, and the GCD formula, with examples and a free
+  calculator.
+publishedDate: 2026-12-09
+readingTime: 6
+category: Utilities
+tags:
+  - lcm calculator
+  - least common multiple
+author: ihatetools Team
+faqs:
+  - question: What is the least common multiple (LCM)?
+    answer: >-
+      The LCM of two or more integers is the smallest positive integer that each
+      input divides into evenly. For example, the LCM of 6 and 8 is 24.
+  - question: What is the LCM of two coprime numbers?
+    answer: >-
+      If two positive integers are coprime, their greatest common divisor is 1,
+      so their LCM is their product. For example, the LCM of 5 and 7 is 35.
+  - question: Can I find the LCM of more than two numbers?
+    answer: >-
+      Yes. Find the LCM progressively for each pair, or take the highest power
+      of each prime across all numbers. The ihatetools LCM Calculator accepts
+      two or more integers.
+---
+What Is the Least Common Multiple?
+
+The least common multiple (LCM) of two or more integers is the smallest positive number that each integer divides into evenly. For example, the LCM of 6 and 8 is 24: 24 ÷ 6 = 4 and 24 ÷ 8 = 3, and no smaller positive number is divisible by both.
+
+LCM is useful when you need to compare repeating cycles, add or subtract fractions with different denominators, or find when recurring events happen together. You may also see it called the lowest common multiple.
+
+Method 1: List the Multiples
+
+For small numbers, write out each number’s multiples until you find the first match.
+
+Multiples of 6: 6, 12, 18, 24, 30…
+
+Multiples of 8: 8, 16, 24, 32…
+
+The first shared multiple is 24, so LCM(6, 8) = 24. This method is easy to understand, but it becomes slow when the numbers are large.
+
+Method 2: Use Prime Factorization
+
+Break each number into prime factors, then take every prime factor at its greatest power in either number.
+
+For 12 and 18: 12 = 2² × 3; 18 = 2 × 3².
+
+Take the largest powers: 2² × 3² = 4 × 9 = 36. Therefore, LCM(12, 18) = 36.
+
+This method works well by hand and makes clear why the answer contains enough copies of each prime factor to be divisible by both inputs.
+
+Method 3: Ladder Division
+
+Write the numbers side by side and divide by prime numbers that divide at least one of them. Carry down a number unchanged when it is not divisible by the selected prime. Continue until all values become 1, then multiply the divisors together. The product is the LCM.
+
+For 12 and 18, divide by 2 to get 6 and 9, then by 2 again to get 3 and 9, then by 3 to get 1 and 3, and by 3 once more to get 1 and 1. Multiply 2 × 2 × 3 × 3 = 36.
+
+Method 4: Use the GCD Formula
+
+For two positive integers, the LCM and greatest common divisor (GCD) are related by: LCM(a, b) = |a × b| ÷ GCD(a, b).
+
+For 12 and 18, the GCD is 6. So LCM = (12 × 18) ÷ 6 = 36. This is efficient in code and for larger numbers when you can calculate the GCD quickly. For more than two numbers, apply the formula repeatedly: find the LCM of the first pair, then find the LCM of that result and the next number.
+
+How to Use the ihatetools LCM Calculator
+
+1. Open the LCM Calculator at https://www.ihatetools.online/tools/lcm-calculator.
+
+1. Enter two or more integers.
+
+1. Choose a solution method, such as prime factorization, ladder division, listing multiples, or the Euclidean GCD formula.
+
+1. Review the result and the step-by-step working.
+
+The calculator is useful for checking homework, verifying a manual calculation, or comparing methods. It supports two or more numbers and explains how the result was reached.
+
+Common LCM Mistakes
+
+• Stopping at any shared multiple: the LCM must be the smallest positive shared multiple.
+
+• Taking only common prime factors: use the greatest exponent of every prime that appears in either factorization.
+
+• Confusing LCM with GCD: the GCD is the largest number that divides all inputs; the LCM is the smallest positive number divisible by them.
+
+• Multiplying the inputs every time: the product is the LCM only when the numbers are coprime. Otherwise, divide their product by the GCD.
+
+• Forgetting signs: for positive and negative nonzero integers, the LCM is conventionally reported as positive.
+
+Quick Check
+
+A good way to verify a result is to divide it by every input. Each quotient should be a whole number. Then check that no smaller positive common multiple exists, or compare the result with the GCD formula for two inputs.
+
+For two positive integers, LCM(a, b) × GCD(a, b) = a × b. This identity gives a quick consistency check after you have found both values.
+
+Frequently Asked Questions
+
+Is LCM the same as the lowest common denominator?
+
+The lowest common denominator is the LCM of the denominators in a set of fractions. It helps you rewrite the fractions with a shared denominator before adding or subtracting them.
+
+What is the LCM of two coprime numbers?
+
+If two positive numbers have a GCD of 1, their LCM is their product. For example, 5 and 7 are coprime, so their LCM is 35.
+
+Can I find the LCM of more than two numbers?
+
+Yes. Find the LCM of the numbers progressively, or use prime factorization and take the highest power of each prime across all inputs. The ihatetools LCM Calculator accepts two or more integers and shows the working.
