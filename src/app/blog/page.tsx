@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BookOpen, Calendar, Clock, ArrowRight, Tag, Sparkles } from 'lucide-react';
-import { BLOG_POSTS } from '@/data/blog';
+import { getAllKeystaticPosts } from '@/lib/blog-reader';
 import { SITE_CONFIG } from '@/data/tools';
 
 export const metadata: Metadata = {
@@ -28,14 +28,15 @@ export const metadata: Metadata = {
   },
 };
 
-export default function BlogIndexPage() {
+export default async function BlogIndexPage() {
+  const posts = await getAllKeystaticPosts();
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: `${SITE_CONFIG.name} Blog`,
     description: 'Helpful tutorials, tool walkthroughs, and developer guides.',
     url: `${SITE_CONFIG.url}/blog`,
-    blogPost: BLOG_POSTS.map((post) => ({
+    blogPost: posts.map((post) => ({
       '@type': 'BlogPosting',
       headline: post.title,
       description: post.description,
@@ -71,45 +72,45 @@ export default function BlogIndexPage() {
         </div>
 
         {/* Featured Post */}
-        {BLOG_POSTS.length > 0 && (
+        {posts.length > 0 && (
           <div className="mb-12">
             <div className="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3 flex items-center gap-1.5">
               <Sparkles className="w-4 h-4 text-amber-500" />
               Featured Article
             </div>
             <Link
-              href={`/blog/${BLOG_POSTS[0].slug}`}
+              href={`/blog/${posts[0].slug}`}
               className="group block bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 hover:shadow-xl hover:border-indigo-300 dark:hover:border-indigo-700 transition-all duration-300"
             >
               <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500 dark:text-slate-400 mb-4">
                 <span
                   className="px-2.5 py-1 rounded-full font-semibold text-white text-xs"
-                  style={{ backgroundColor: BLOG_POSTS[0].categoryColor }}
+                  style={{ backgroundColor: posts[0].categoryColor }}
                 >
-                  {BLOG_POSTS[0].category}
+                  {posts[0].category}
                 </span>
                 <span className="flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5" />
-                  {BLOG_POSTS[0].date}
+                  {posts[0].date}
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5" />
-                  {BLOG_POSTS[0].readingTime} min read
+                  {posts[0].readingTime} min read
                 </span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors mb-3">
-                {BLOG_POSTS[0].title}
+                {posts[0].title}
               </h2>
 
               <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg mb-6 leading-relaxed">
-                {BLOG_POSTS[0].description}
+                {posts[0].description}
               </p>
 
               <div className="flex items-center justify-between">
                 <div className="flex flex-wrap gap-2">
-                  {BLOG_POSTS[0].tags.slice(0, 4).map((tag) => (
+                  {posts[0].tags.slice(0, 4).map((tag) => (
                     <span
                       key={tag}
                       className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
@@ -129,7 +130,7 @@ export default function BlogIndexPage() {
 
         {/* Blog Posts Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {BLOG_POSTS.slice(1).map((post) => (
+          {posts.slice(1).map((post) => (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}

@@ -1,0 +1,44 @@
+---
+title: Base64 Encoding & Decoding Explained With Free Tool
+description: >-
+  A developer-friendly explanation of Base64 encoding: what it is, when to use
+  it, how to encode or decode text and files, and common API use cases.
+publishedDate: '2024-10-15'
+modifiedDate: '2026-12-09'
+readingTime: 5
+category: Developer Tools
+tags:
+  - base64
+  - encoding
+  - decoding
+  - developer tools
+  - api
+author: ihatetools Team
+faqs:
+  - question: What is the difference between Base64 and Base64URL?
+    answer: >-
+      Standard Base64 uses + and / which can break URLs, while Base64URL
+      replaces them with - and _ and omits = padding.
+---
+## What Is Base64?
+
+Base64 is a binary-to-text encoding scheme that converts binary data (bytes) into a string of 64 ASCII characters (`A-Z`, `a-z`, `0-9`, `+`, `/`). It lets you safely transmit binary data over channels designed for text.
+
+## When Do Developers Use Base64?
+
+- **HTTP Basic Auth** — Credentials are Base64-encoded in the `Authorization` header.
+- **Data URLs** — Embedding images in HTML/CSS as `data:image/png;base64,...`.
+- **JWT Tokens** — Header and payload sections are Base64URL-encoded.
+- **Email attachments** — MIME standard uses Base64 for binary attachments.
+- **API payloads** — Binary files included in JSON bodies.
+
+## Base64 vs Base64URL
+
+Standard Base64 uses `+` and `/` which break in URLs. Base64URL replaces them with `-` and `_` respectively and omits padding `=`. JWTs use Base64URL.
+
+## Using the ihatetools Base64 Tool
+
+1. Open [Base64 Encoder / Decoder](/tools/base64-converter).
+2. Switch between Encode and Decode mode.
+3. Paste text or upload a file.
+4. Copy the output instantly — all processing is local.

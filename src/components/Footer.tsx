@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Zap } from 'lucide-react';
 import { SITE_CONFIG, TOOL_CATEGORIES } from '@/data/tools';
 
@@ -8,6 +9,10 @@ import { SITE_CONFIG, TOOL_CATEGORIES } from '@/data/tools';
 const CURRENT_YEAR = 2026;
 
 export function Footer() {
+  const pathname = usePathname();
+  if (pathname?.startsWith('/keystatic')) {
+    return null;
+  }
   const currentYear = CURRENT_YEAR;
 
   const toolLinks = [

@@ -16,7 +16,7 @@ import {
   ChevronRight,
 } from 'lucide-react';
 import { TOOL_CATEGORIES, TOOLS, SITE_CONFIG } from '@/data/tools';
-import { getAllPosts } from '@/data/blog';
+import { getAllKeystaticPosts } from '@/lib/blog-reader';
 
 export const metadata: Metadata = {
   title: 'Free Online Tools — 100% Private & Fast',
@@ -61,8 +61,8 @@ const categoryIcons: Record<string, React.ElementType> = {
 const featuredTools = TOOLS.filter((t) => t.isFeatured);
 const popularTools = TOOLS.filter((t) => t.isPopular).slice(0, 9);
 
-export default function HomePage() {
-  const recentPosts = getAllPosts().slice(0, 3);
+export default async function HomePage() {
+  const recentPosts = (await getAllKeystaticPosts()).slice(0, 3);
 
   const websiteSchema = {
     '@context': 'https://schema.org',

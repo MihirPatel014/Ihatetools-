@@ -35,6 +35,10 @@ export function Navbar() {
   const [toolsOpen, setToolsOpen] = useState(false);
   const pathname = usePathname();
 
+  if (pathname?.startsWith('/keystatic')) {
+    return null;
+  }
+
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 12);
     window.addEventListener('scroll', handleScroll, { passive: true });

@@ -1,8 +1,8 @@
 import { MetadataRoute } from 'next';
 import { TOOLS, SITE_CONFIG } from '@/data/tools';
-import { BLOG_POSTS } from '@/data/blog';
+import { getAllKeystaticPosts } from '@/lib/blog-reader';
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = SITE_CONFIG.url;
 
   // Use a real approximate launch date for core pages
@@ -51,9 +51,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Blog post routes
-  const blogRoutes: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
+  const posts = await getAllKeystaticPosts();
+  const blogRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: post.date,
+    lastModified: post.modifiedDate || post.date,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));

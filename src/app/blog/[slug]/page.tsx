@@ -2,22 +2,26 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { ArrowLeft, Calendar, Clock, Tag, User, Sparkles, Wrench } from 'lucide-react';
-import { BLOG_POSTS } from '@/data/blog';
+import { getAllKeystaticPosts, getKeystaticPostBySlug } from '@/lib/blog-reader';
 import { SITE_CONFIG } from '@/data/tools';
+import { BlogSidebar } from '@/components/blog/BlogSidebar';
+
+export const instant = false;
 
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
 export async function generateStaticParams() {
-  return BLOG_POSTS.map((post) => ({
+  const posts = await getAllKeystaticPosts();
+  return posts.map((post) => ({
     slug: post.slug,
   }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
-  const post = BLOG_POSTS.find((p) => p.slug === slug);
+  const post = await getKeystaticPostBySlug(slug);
 
   if (!post) {
     return {
@@ -43,12 +47,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       siteName: SITE_CONFIG.name,
       type: 'article',
       publishedTime: post.date,
-      modifiedTime: post.date,
+      modifiedTime: post.modifiedDate,
       authors: [post.author],
       tags: post.tags,
       images: [
         {
-          url: '/og-image.png',
+          url: post.coverImage || '/og-image.png',
           width: 1200,
           height: 630,
           alt: post.title,
@@ -59,18 +63,22 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       card: 'summary_large_image',
       title: post.title,
       description: post.description,
-      images: ['/og-image.png'],
+      images: [post.coverImage || '/og-image.png'],
     },
   };
 }
 
 export default async function BlogPostPage({ params }: PageProps) {
   const { slug } = await params;
-  const post = BLOG_POSTS.find((p) => p.slug === slug);
+  const post = await getKeystaticPostBySlug(slug);
 
   if (!post) {
     notFound();
   }
+
+  const imageUrl = post.coverImage
+    ? `${SITE_CONFIG.url}${post.coverImage}`
+    : `${SITE_CONFIG.url}/og-image.png`;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -80,9 +88,9 @@ export default async function BlogPostPage({ params }: PageProps) {
         '@id': `${SITE_CONFIG.url}/blog/${post.slug}#article`,
         headline: post.title,
         description: post.description,
-        image: [`${SITE_CONFIG.url}/og-image.png`],
+        image: [imageUrl],
         datePublished: post.date,
-        dateModified: post.date,
+        dateModified: post.modifiedDate,
         author: {
           '@type': 'Organization',
           name: post.author,
@@ -132,7 +140,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         {/* Navigation & Breadcrumb */}
         <div className="mb-8 flex items-center justify-between">
           <Link
@@ -188,12 +196,43 @@ export default async function BlogPostPage({ params }: PageProps) {
           </div>
         </header>
 
-        {/* Article Body */}
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-10 shadow-sm">
+        {/* Article Body + Sticky Sidebar */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-10 shadow-sm">
           <div
             className="prose dark:prose-invert max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-a:text-indigo-600 dark:prose-a:text-indigo-400 prose-code:bg-slate-100 dark:prose-code:bg-slate-800 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:font-mono prose-code:text-xs"
-            dangerouslySetInnerHTML={{ __html: post.content }}
+            dangerouslySetInnerHTML={{ __html: post.htmlContent }}
           />
+
+          {post.faqs.length > 0 && (
+            <div className="mt-10 pt-6 border-t border-slate-100 dark:border-slate-800 space-y-4">
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                Frequently Asked Questions
+              </h2>
+              <div className="space-y-3">
+                {post.faqs.map((faq) => (
+                  <div key={faq.question} className="rounded-xl bg-slate-50 dark:bg-slate-800/60 p-4">
+                    <h3 className="text-sm font-semibold text-slate-900 dark:text-white">{faq.question}</h3>
+                    <p className="text-sm text-slate-600 dark:text-slate-300 mt-1">{faq.answer}</p>
+                  </div>
+                ))}
+              </div>
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: JSON.stringify({
+                    '@context': 'https://schema.org',
+                    '@type': 'FAQPage',
+                    mainEntity: post.faqs.map((faq) => ({
+                      '@type': 'Question',
+                      name: faq.question,
+                      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+                    })),
+                  }),
+                }}
+              />
+            </div>
+          )}
 
           {/* Tags */}
           <div className="mt-12 pt-6 border-t border-slate-100 dark:border-slate-800">
@@ -211,6 +250,15 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </span>
               ))}
             </div>
+          </div>
+          </div>
+
+          <div className="lg:col-span-4">
+            <BlogSidebar
+              url={`${SITE_CONFIG.url}/blog/${post.slug}`}
+              title={post.title}
+              headings={post.headings}
+            />
           </div>
         </div>
 
