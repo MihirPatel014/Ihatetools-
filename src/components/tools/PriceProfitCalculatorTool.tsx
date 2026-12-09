@@ -497,6 +497,11 @@ export function PriceProfitCalculatorTool() {
           ]}
           relatedTools={[
             {
+              name: 'E-Commerce Profit Planner',
+              href: '/tools/ecommerce-profit-planner',
+              description: 'Plan bundle inventory, dispatch capital, and operating profit.',
+            },
+            {
               name: 'Label Crop & Sort',
               href: '/tools/label-crop-sort',
               description: 'Crop tax invoices, sort by SKU or courier, and merge shops.',
@@ -505,11 +510,6 @@ export function PriceProfitCalculatorTool() {
               name: 'Meesho QR Labels',
               href: '/tools/meesho-qr-labels',
               description: 'Add your shop QR code to every shipping label.',
-            },
-            {
-              name: 'PDF Crop',
-              href: '/tools/pdf-crop',
-              description: 'Draw a rectangle to batch crop multi-page PDFs.',
             },
             {
               name: 'PDF Layout',

@@ -43,6 +43,7 @@ import {
   FileText,
   ShoppingBag,
   Calculator,
+  Package,
   Tag,
   Crop,
   LayoutGrid,
@@ -52,6 +53,12 @@ import {
   FileCode,
   MonitorSmartphone,
   Server,
+  LayoutDashboard,
+  Tags,
+  Wallet,
+  RefreshCw,
+  Landmark,
+  Undo2,
 } from 'lucide-react';
 import { TOOL_CATEGORIES, TOOLS, ToolItem, SITE_CONFIG } from '@/data/tools';
 
@@ -86,6 +93,7 @@ const iconMap: Record<string, React.ElementType> = {
   FileText,
   ShoppingBag,
   Calculator,
+  Package,
   Tag,
   Crop,
   LayoutGrid,
@@ -95,6 +103,12 @@ const iconMap: Record<string, React.ElementType> = {
   FileCode,
   MonitorSmartphone,
   Server,
+  LayoutDashboard,
+  Tags,
+  Wallet,
+  RefreshCw,
+  Landmark,
+  Undo2,
 };
 
 const categoryIconMap: Record<string, React.ElementType> = {

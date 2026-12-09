@@ -386,6 +386,11 @@ export function LabelCropSortTool() {
           ]}
           relatedTools={[
             {
+              name: 'E-Commerce Profit Planner',
+              href: '/tools/ecommerce-profit-planner',
+              description: 'Plan bundle inventory, dispatch capital, and operating profit.',
+            },
+            {
               name: 'Price & Profit Calculator',
               href: '/tools/price-profit-calculator',
               description: 'Calculate real profit after returns, GST & RTO.',
