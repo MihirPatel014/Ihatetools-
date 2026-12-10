@@ -59,9 +59,23 @@ function addHeadingIds(html: string): { html: string; headings: BlogHeading[] } 
 
 const reader = createReader(process.cwd(), keystaticConfig);
 
+function logReaderFailure(operation: string, error: unknown): never {
+  console.error(`[blog-reader] Failed to ${operation} Keystatic blog content.`, {
+    storage: keystaticConfig.storage.kind,
+    contentDirectory: 'src/content/blog',
+    error,
+  });
+  throw error;
+}
+
 export async function getAllKeystaticPosts(): Promise<KeystaticBlogPost[]> {
   'use cache';
-  const entries = await reader.collections.posts.all();
+  let entries;
+  try {
+    entries = await reader.collections.posts.all();
+  } catch (error) {
+    logReaderFailure('read collection', error);
+  }
 
   const posts = await Promise.all(
     entries.map(async (entry) => {
@@ -95,7 +109,12 @@ export async function getAllKeystaticPosts(): Promise<KeystaticBlogPost[]> {
 
 export async function getKeystaticPostBySlug(slug: string): Promise<KeystaticBlogPost | null> {
   'use cache';
-  const entry = await reader.collections.posts.read(slug);
+  let entry;
+  try {
+    entry = await reader.collections.posts.read(slug);
+  } catch (error) {
+    logReaderFailure(`read post "${slug}"`, error);
+  }
   if (!entry) return null;
 
   const { node } = await entry.content();
